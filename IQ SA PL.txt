@@ -5,7 +5,7 @@
 4. classCast Exception in exception handling?
 5. what are Collection classes or interfaces used in your project?
 6. what is SAM Interface?
-7. Functional interface in java?
+7. 
 8. Difference Between Service and Component?
 9. what is use of service layer ?
 10. what are String methods you have used in your project ?
@@ -526,13 +526,27 @@ interview questions
 4.Coding problem on string array
 5.Project architecture
 6.Agile methodology
-7.Java basic question: why string are immutable, difference between string, string buffer, string builder, what is collection, difference between list, set, map            
+7.Java basic question: 
+why string are immutable \
+difference between string, 
+string buffer, 
+string builder, \
+what is collection, 
+difference between list, set, map            
 
 
 
 Java Backend Developer Self intro
-Which java version used in project Which gateway used About AWS Have you used Linked list in your project and
-why List .of ( "a", "c","f","g","k",) List .of ( c","f","g","k",) Find unique elements Which services you have worked on your project Which databases used All are scenario based questions What happens if u divide an integer by zero ?
+Which java version used in project 
+Which gateway used 
+About AWS 
+Have you used Linked list in your project,
+why List .of ( "a", "c","f","g","k",) List .of ( c","f","g","k",)
+Find unique elements
+Which services you have worked on your project 
+Which databases used 
+All are scenario based questions 
+What happens if u divide an integer by zero ?
 
 What is Dispatcher Servlet?
 What r d advantages of micro services?
@@ -874,7 +888,10 @@ type here. So if you define the application scope over this beam, then what woul
 1. How you Review the code at production Level
 2. How you optimize the code
 3. How you do or monitor logs
-4. How im Testing (Junit) & How you write test code for private Method              List of Questions Asked by the User
+4. How im Testing (Junit) & How you write test code for private Method              
+
+
+List of Questions Asked by the User
 1. What is the date today?
 2. What is the time?
 3. Java 8 features vs Java 17 in table.
@@ -894,7 +911,9 @@ type here. So if you define the application scope over this beam, then what woul
 17. What about exception handling and hierarchy of exceptions?
 18. Flow chart for exception hierarchy.
 19. Checked vs unchecked exceptions examples.
-20. Have you worked on the framework Spring-PyBoot? Tell me the difference between Spring and Spring 21. Spring vs Spring Boot in table.
+20. Have you worked on the framework Spring-PyBoot? 
+    Tell me the difference between Spring and Spring 
+21. Spring vs Spring Boot in table.
 22. Annotations in Spring Boot.
 23. Spring Boot application annotations and their work.
 24. What about the @Profile annotation in Spring Boot?
@@ -908,6 +927,8 @@ type here. So if you define the application scope over this beam, then what woul
 32. What is StringFly?
 33. What is the example for Singleton?
 34. In a program, I have a string and I need to count the occurrences of a letter in that string. Write a program               Java 8 parallel streams utilize multiple threads to process data concurrently, thereby potentially improving performance for suitable operations. Here's how it works:
+
+
 1. Fork/Join Framework:
 Parallel streams internally use the Fork/Join framework, introduced in Java 7, for managing threads.
 This framework uses a thread pool called the "common pool" by default.
@@ -982,7 +1003,11 @@ Coding Problems
 How to find the first non-repeating character in a string?
 What is the use of getOrDefault() in Java?
 Write Java code to switch the case of each character in a string without using predefined methods.
-Write Java code to transform a string by identifying if a character is uppercase or lowercase and flipping it. Core Java Interview Questions
+Write Java code to transform a string by identifying if a character is uppercase or lowercase and flipping it. 
+
+
+
+Core Java Interview Questions
 What are JDK, JRE, and JVM?
 Explain the four pillars of OOP.
 What is the difference between String, StringBuilder, and StringBuffer?
@@ -1610,7 +1635,8 @@ Extra Questions
 6. What are the new features are there in Java 8?
 7. Difference between Java 7 and Java 8?
 8. Why string is immutable?
-9. Difference between string, string buffer and string builder. When to use string, string buffer and string builder.
+9. Difference between string, string buffer and string builder. 
+         When to use string, string buffer and string builder.
 10. What is boxing and unboxing?
 11. What is constant pool?
 12. What are the types of memory in java?
@@ -1634,7 +1660,8 @@ Extra Questions
 30. Why to use finally block in try catch? Example.
 31. Difference between throw, throws and throwable.
 32. How to create custom exception? Write code.
-33. Suppose there is three class and each class is independent with each other if exception occur in last class then how to handle it in first clas?
+33. Suppose there is three class and each class is independent with each other,
+           if exception occur in last class then how to handle it in first clas?
 34. Can you write multi catch block?
 35. What is serialization? Why we use serialization?
 36. What is transient keyword?
@@ -1754,10 +1781,32 @@ Throw and throws keyword Final finally finalize Hashmap and hashtable Exception 
 
 Capgemini
 Java 8 features Access Specifiers
-Arraylist and linkedlist Abstract class and interface @autowired @requestmapping@ getmapping Oops conceptRuntime polymorphism Checked and unchecked exception FinalFinally serialization Overloading and overridingHow to connect 2 tables in spring application Project explanation
+Arraylist and linkedlist 
+Abstract class and interface 
+@autowired @requestmapping @getmapping 
+Oops 
+conceptRuntime 
+polymorphism 
+Checked and unchecked exception 
+FinalFinally 
+serialization 
+Overloading and overriding
+How to connect 2 tables in spring application 
+Project explanation
 
 Newgen
-Polymorphism Overriding and overloading AbstractionEncapsulation Lambda expression Functional interface Hashmap Arraylist and LinkedList Transient keyword Synchronization ORM tool Project
+Polymorphism 
+Overriding and overloading 
+Abstraction
+Encapsulation 
+Lambda expression 
+Functional interface 
+Hashmap 
+Arraylist and LinkedList 
+Transient keyword 
+Synchronization 
+ORM tool 
+Project
 
 Fujitsu
 New features of java 
@@ -1797,13 +1846,18 @@ interfaces present then why we use abstract class.
 10. Difference between final,finally and finalize.
 11. What is Exception handling and Explain Exception handling hierarchy .
 12. Difference between throw and throws keyword. 13.What is serialization and deserialization.
-14.Use of super and this keyword. 15.Explain Thread Life Cycle, wait and sleep. 16.How threads are created.
-17.String Builder and String Buffer. 18.Program on Comparator and Comparable. 19.Collections:
-20.Difference between collection and collections. 21.Difference between Arraylist and Linked List. 22.Difference between Array and Arraylist.
+14. Use of super and this keyword. 15.Explain Thread Life Cycle, wait and sleep. 16.How threads are created.
+17. String Builder and String Buffer. 18.Program on Comparator and Comparable. 19.Collections:
+20. Difference between collection and collections. 
+21. Difference between Arraylist and Linked List. 
+22. Difference between Array and Arraylist.
 23. Hashmap and Hashtable.Which one is used for better performance.
 24. Program to retrieve 2nd element of the list from the bucket of Hashtable(Collision).
-25. Difference between Hashmap, Hashtable and HashSet. 26.Program to store and retrieve data from the Hashtable. 27.Internal working of Hashmap.
-28. What is Hashcode and Hashing technique. 29.Write a program for reverse of an array Advanced Java:
+25. Difference between Hashmap, Hashtable and HashSet. 
+26. Program to store and retrieve data from the Hashtable. 
+27. Internal working of Hashmap.
+28. What is Hashcode and Hashing technique. 
+29. Write a program for reverse of an array Advanced Java:
 
 1. Difference between JPA and Hibernate.
 2. What is Get and Post method.
@@ -1829,7 +1883,10 @@ MYSQL:
 5. 2nd and 7th maximum salary.
 
 Project:
-Explain briefly your project. How many tables are present in your project. Which type of collection you use in your project. What was your day to day
+Explain briefly your project. 
+How many tables are present in your project. 
+Which type of collection you use in your project. 
+What was your day to day
 work in your company.
 1. What is collection framework?
 2. Difference between arraylist and linked list?
