@@ -5,7 +5,7 @@
 4. classCast Exception in exception handling?
 5. what are Collection classes or interfaces used in your project?
 6. what is SAM Interface?
-7. 
+7. Functional interface in java?
 8. Difference Between Service and Component?
 9. what is use of service layer ?
 10. what are String methods you have used in your project ?
