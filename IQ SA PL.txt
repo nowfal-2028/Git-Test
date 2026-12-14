@@ -1,0 +1,2343 @@
+11/12/2026 - Interview / me
+1. what are roles and responsiblities in current/previous company?
+2. difference between Thread and multithread?
+3. difference between Throw and throws?
+4. classCast Exception in exception handling?
+5. what are Collection classes or interfaces used in your project?
+6. what is SAM Interface?
+7. 
+8. Difference Between Service and Component?
+9. what is use of service layer ?
+10. what are String methods you have used in your project ?
+11. Difference between equals() method and = Operator?
+12. what is supermost class in Java?
+13. how you secure your application in springboot? 
+14. In MySQL, what is difference between function and procedure? 
+  how will rate yourself in core java and springboot?
+  
+
+
+
+
+First Round Questions:- 
+
+Internal working of Hash map
+Abstract class
+How does 2 Micro services communicate?
+Diff between Final, finally, finalize
+Example for spring boot annotations
+Design patterns topic
+Bubble sorting
+Transient variable
+Java 8 features
+Different between INTERFACE AND ABSTRACT CLASS
+Code:
+Find the 2nd highest value from the table (take any array as an example)
+Given an array...
+Arrange them in ascending or descending order
+Write a Query to find the highest salary from the given table,   Scenario-Based Microservices & Spring Boot
+
+
+
+Interview Questions
+1. Microservices Failure Handling
+1 If there is a failure in communication between microservices, how would you handle it?
+2 What resilience4j patterns would you implement in a microservices system to handle failures?
+3 How would you implement Retry Mechanism and Timeout Configuration in a Spring Boot
+application?
+4 How does Resilience4j help in building fault-tolerant microservices?
+5 What is a Circuit Breaker pattern, and how does it help when a service repeatedly fails?
+6 If a downstream service becomes slow or unresponsive, how would you prevent your service
+from being affected?
+
+
+
+2. Kafka Failure & Retry Mechanisms
+1 How would you handle message processing failures in Kafka?
+2 What is the purpose of a Dead Letter Queue (DLQ) in Kafka?
+3 How does Kafka Retry mechanism work when a consumer fails to process a message?
+4 What strategies would you implement to ensure message reliability and avoid message loss?
+5 What would you do if a Kafka consumer keeps failing for the same message repeatedly?
+3. Distributed Transactions
+1 What challenges arise when dealing with distributed transactions in microservices?
+2 How does the Saga Design Pattern help in handling distributed transaction failures?
+3 What is the difference between Orchestration Saga and Choreography Saga?
+4 If one service fails during a distributed transaction, how would you maintain data consistency?
+4. Payment Failure Scenario
+1 If the Payment Service fails to process a payment, how would you handle the failure?
+2 How would you implement Retry Mechanism and Compensation Logic to maintain data
+consistency?
+3 What steps would you take to ensure that the user is not charged multiple times during retries?
+4 How would you ensure idempotency in a payment processing system?
+
+Real-World Technical Challenge
+
+1 Explain one or two challenging use cases you worked on recently in terms of technical
+implementation.
+2 What was the problem, what approach did you follow, and how did you solve it?
+3 What were the technical challenges, and what design decisions did you take to resolve them?
+
+Additional Related Scenario Questions
+
+1 How would you design a doctor appointment booking system to avoid double booking?
+2 If two users try to book the same doctor slot at the same time, how would you handle it?
+3 How would you implement optimistic locking in a booking system?
+4 How would you scale the appointment booking service if the number of users increases
+drastically?
+5 How would you handle race conditions in a distributed booking system?
+6 How would you design the system to support appointment cancellation and rescheduling?                   
+
+
+
+Brief Answers to Your Questions
+Features of Java 8
+Introduced Lambda expressions, Stream API, Default methods, Optional class, Date/Time API,
+Functional interfaces, Method references, and Collectors.
+Map vs FlatMap
+- map: Transforms each element in a stream.
+- flatMap: Transforms each element into a stream and flattens the result.
+Callable vs Runnable
+- Runnable: Does not return a result and cannot throw exceptions.
+- Callable: Returns a result and can throw exceptions.
+Sum of even and odd numbers in an array using Java 8
+Use IntStream.of(arr).filter(x -> x % 2 == 0).sum() for even, and IntStream.of(arr).filter(x -> x % 2 !=
+0).sum() for odd.
+SQL query to find duplicate records
+SELECT column1, column2, COUNT(*) AS duplicate_count
+FROM table_name
+GROUP BY column1, column2
+HAVING COUNT(*) > 1;
+Finding duplicates with n number of columns
+Use GROUP BY with all columns involved, e.g. GROUP BY column1, column2, ..., columnN.
+Spring container
+Manages beans, handles their lifecycle, and injects dependencies. Main types: BeanFactory (basic)
+and ApplicationContext (advanced with additional features).
+ApplicationContext in Spring
+An advanced container that provides features like event handling, internationalization, and
+integration with Spring AOP, used for managing beans and dependency injection.
+@Qualifier in Spring
+Resolves ambiguity when multiple beans of the same type exist by specifying the exact bean to
+inject.
+JPA vs CRUD
+- JPA: A specification for ORM, offering advanced features for managing data.
+- CRUD: Basic operations (Create, Read, Update, Delete) on data, which can be implemented using
+JPA or other frameworks.                     
+
+
+
+Interview Questions List
+1. Can you explain your work experience and the projects you have worked on?
+2. How long have you worked on the LIME project? What was your role?
+3. How long have you worked on the Radisson project?
+4. Can you explain any challenges you faced while working on these projects?
+5. You mentioned working from 2021 to 2023, but you completed your BCA in 2023-can you clarify
+your experience timeline?
+6. How was your transition from internship to a full-time role?
+7. What was the first project you worked on, and what was your contribution?
+8. Which code repository was used for version control?
+9. Have you faced code conflicts when multiple developers were working on the same file? How did
+you resolve them?
+10. What Git commands do you frequently use? (e.g., git status, git diff, git add, git commit)
+11. Were there any approvals needed before deploying to the dev environment?
+12. How did the deployment process work in your project?
+13. Were any tools configured to check for test case coverage before deployment?
+14. Did your project use SonarQube for enforcing coding best practices?
+15. What coding best practices were followed in your project?
+16. Where was the database stored? (AWS S3, MySQL?)
+17. What was stored in AWS S3?
+18. How was the front-end connected to the back-end? Describe the data flow.
+19. Can you explain a RESTful API that you developed?
+20. How did you handle unit testing? Did you use JUnit?
+21. How did you test your API before deploying it? (e.g., Postman, Swagger)
+22. If an application needs to be expanded to multiple languages (e.g., English, German, French),
+how would you handle it?
+23. What are internationalization (i18n) and localization (l10n)?
+24. How would you manage multiple translations for an application?
+25. How would you ensure the UI/UX adapts to different languages?
+26. How would you format dates, numbers, and currencies for different regions?
+27. What challenges might arise when adding new languages to an application?                   
+
+
+
+Java Backend Interview Questions & Answers
+Q: What are your day-to-day activities as a Java backend developer in an Agile hotel
+management project?
+A: A Java backend developer in an Agile project works on implementing new features, debugging,
+writing unit tests, reviewing code, participating in daily stand-ups, sprint planning, and collaborating
+with frontend developers and testers.
+Q: What are the features of Java 8 Stream API used in projects?
+A: Java 8 Stream API allows functional-style operations on collections, including filtering, mapping,
+sorting, and reducing. It supports parallel execution for better performance.
+Q: How do you sort a list of employees by location and then by salary?
+A: You can use Stream API:
+employees.stream().sorted(Comparator.comparing(Employee::getLocation).thenComparing(Employ
+ee::getSalary)).collect(Collectors.toList());
+Q: How do you group a list of employees by location?
+A: Using Stream API:
+Map<String, List<Employee>> groupedByLocation =
+employees.stream().collect(Collectors.groupingBy(Employee::getLocation));
+Q: What is a high-level stream over a list in Java?
+A: A high-level stream processes elements in a functional and declarative way without modifying the
+original collection.
+Q: What is a collection in HashMap?
+A: HashMap in Java is a collection of key-value pairs, where keys are unique and values can be
+duplicated.
+Q: Can we store a list in a Map?
+A: Yes, we can store a List as a value in a Map. Example: Map<String, List<Employee>>
+employeeMap = new HashMap<>();
+Q: What is a parallel stream in Java?
+A: A parallel stream splits the data into multiple parts and processes them in parallel using multiple
+threads for faster execution.
+Q: What is the purpose of a static method?
+A: A static method belongs to the class rather than any instance. It is used for utility functions that
+don?t require object state.
+Q: What is the use of an abstract method?
+A: An abstract method is declared without implementation in an abstract class and must be
+implemented in a subclass.
+Q: Have you used static methods in real-world projects?
+A: Yes, for utility classes like StringUtils, Math, or Database Connection Helper methods.
+Q: What is a static class in a project?
+A: A static class cannot be instantiated and is used to hold utility methods and constants.
+Q: How do you use the final keyword in Java?
+A: The final keyword is used for constants, method prevention of overriding, and class prevention of
+inheritance.
+Q: What is an enum in Java?
+A: An enum is a special class that represents a group of constants, used for fixed values like days of
+the week.
+Q: What is a group of constants in an enum?
+A: Enums group constants together. Example: enum Days { MONDAY, TUESDAY, WEDNESDAY };
+Q: What is Spring Boot and its lifecycle?
+A: Spring Boot simplifies application development. Lifecycle stages: Start, Dependency Injection,
+Bean Initialization, and Shutdown.
+Q: What is a database bean in Oracle/PostgreSQL and how to configure it?
+A: A database bean is a Spring component that manages database connections using
+configurations in application.properties.
+Q: Where do you configure database details?
+A: Database details are configured in application.properties or application.yml in a Spring Boot
+project.
+Q: How do you configure multiple databases in a Spring Boot application?
+A: Use multiple DataSource beans and configure different entity managers for each database.
+Q: What do you do after receiving multiple environment endpoint URLs?
+A: Configure URLs in environment-specific properties and use profiles for switching between
+development, testing, and production environments.
+Q: What is Spring Security?
+A: Spring Security provides authentication and authorization mechanisms for securing applications.
+Q: Can you call an internal service within a Spring Boot application?
+A: Yes, using RestTemplate, WebClient, or FeignClient for internal API calls.
+Q: When do you use RestTemplate?
+A: RestTemplate is used to make REST API calls in Spring Boot applications.
+Q: What is a composite key in a database?
+A: A composite key consists of two or more columns combined to form a unique identifier for a
+record.
+Q: What is a stored procedure?
+A: A stored procedure is a precompiled SQL block stored in the database for execution.
+Q: What is a view in Java?
+A: In Java, a view refers to the UI layer in MVC architecture, which can be implemented using JSP,
+Swing, or JavaFX.                 
+
+
+
+Java Interview Questions
+1. What is the difference between ExecutorService and ForkJoinPool?
+Answer: ExecutorService is used for managing and controlling thread pools, while ForkJoinPool is
+specialized for divide-and-conquer tasks, leveraging work-stealing for efficiency.
+2. What are the key features of Java?
+Answer: Key features include platform independence, object-oriented programming, automatic
+memory management (Garbage Collection), robust security, and multithreading support.
+3. Explain memory management in Java.
+Answer: Java uses automatic memory management via Garbage Collection, which reclaims memory
+by removing unused objects, reducing the risk of memory leaks.
+4. What is thread safety, and how can it be achieved in Java?
+Answer: Thread safety ensures shared data consistency in multithreaded environments. Achieved
+via synchronization, locks, and concurrent utilities like ConcurrentHashMap.
+5. Find the first non-repeated character in a string using Java 8.
+Answer: Using Java 8 Streams: 'str.chars().mapToObj(c -> (char) c).filter(ch -> str.indexOf(ch) ==
+str.lastIndexOf(ch)).findFirst().orElse(null);'.
+6. What is the difference between wait() and sleep() in Java?
+Answer: wait() releases the monitor lock, pausing the thread until notified, while sleep() pauses a
+thread for a fixed duration without releasing locks.
+7. Features of Java 8.
+Answer: Java 8 introduced Lambda Expressions, Stream API, Default Methods in Interfaces,
+Optional class, and new Date-Time API for enhanced functionality.
+8. What are Lambda Expressions in Java?
+Answer: Lambda expressions provide a concise way to represent anonymous functions, enabling
+cleaner code for functional programming.
+9. What is a Functional Interface in Java?
+Answer: An interface with exactly one abstract method, such as Runnable or Callable, used
+primarily in Lambda Expressions.
+10. Where do you keep dependencies in a Java project?
+Answer: Dependencies are typically managed in build tools like Maven (pom.xml) or Gradle
+(build.gradle) for streamlined project management.                 
+
+
+
+Serial-wise List of Questions
+1. What is the difference between `ArrayList` and `Set`?
+2. Is there any implementation of `Set` where we can maintain the order?
+3. Can you explain what is `TreeSet` and its use case?
+4. Can we have duplicate keys in a `HashMap`?
+5. Can we have duplicate values in a `HashMap`?
+6. What is the difference between `HashMap` and `Multimap`?
+7. How is `HashMap` internally implemented in Java?
+8. How does `HashMap` handle hash collisions?
+9. What is the difference between `@InjectMocks` and `@Mock` in Mockito?
+10. When writing JUnit tests, how can we avoid writing the same setup code repeatedly for multiple
+tests?
+11. What is the execution order when debugging a test with `@BeforeEach` and specific test
+methods?
+12. What are marker interfaces in Java?
+13. Explain any two or three predefined marker interfaces in Java.
+14. Write a Java program to find numbers divisible by 3, divide them by 3, and find the greatest
+quotient using Java Streams.
+15. How can the previous program be modified to avoid passing a comparator argument to the
+`max` method?
+16. What are the different map functions in Java Streams, such as `mapToInt` and `mapToLong`?
+17. Write a program using Java Streams to filter students with attendance greater than 80 from a
+`Map<Integer, Student>` where the key is a roll number, and the value is a `Student` object.
+18. Modify the program to sort the students by marks in descending order.
+19. What is NSCIT, and what does the company do?           
+
+
+Java and SQL Interview Questions with Answers
+
+1. Write a Java program to find the second highest element in an array using Java 8 Streams.
+Answer:
+import java.util.Arrays;
+import java.util.Comparator;
+import java.util.List;
+import java.util.Optional;
+public class SecondHighest {
+public static void main(String[] args) {
+List<Integer> numbers = Arrays.asList(4, 1, 2, 5, 3, 5, 7, 7, 6);
+Optional<Integer> secondHighest = numbers.stream()
+.distinct()
+.sorted(Comparator.reverseOrder())
+.skip(1)
+.findFirst();
+secondHighest.ifPresent(System.out::println);
+}
+}
+2. How do you ensure a piece of code is executed by only one thread at a time?
+Answer:
+You can use `synchronized` blocks, `ReentrantLock`, or `Atomic` variables.
+Example using synchronized:
+synchronized (this) {
+// Critical section
+}
+3. How would you refactor a piece of code to use Lambda expressions?
+Answer:
+If you have an anonymous class like:
+Runnable r = new Runnable() {
+public void run() {
+System.out.println("Running...");
+}
+};
+It can be refactored using a lambda expression:
+Runnable r = () -> System.out.println("Running...");
+4. Write an SQL query to find the average salary for each department, excluding salaries
+above a certain threshold.
+Answer:
+SELECT department_id, AVG(salary) AS average_salary
+FROM employees
+WHERE salary <= 50000
+GROUP BY department_id;
+5. How to connect a Spring Boot application to a database using JDBC?
+Answer:
+1. Add `spring-boot-starter-jdbc` dependency in `pom.xml`.
+2. Configure `application.properties`:
+spring.datasource.url=jdbc:mysql://localhost:3306/mydb
+spring.datasource.username=root
+spring.datasource.password=root_password
+3. Use `JdbcTemplate` for database operations.           
+
+
+
+
+
+Summary of Questions and Queries
+1. Static keyword in Java
+- How is `static` used in Java?
+- Can we use non-static inside a static method?
+2. Use of Static Variables
+- Where do you use static variables in your code?
+- Examples of static variables in real-world scenarios.
+3. Utility Classes
+- Are utility classes static or not?
+4. Abstract Classes vs Interfaces
+- Tabular differences between abstract classes and interfaces.
+- Can abstract classes and interfaces be instantiated like normal classes?
+5. Loose Coupling
+- What is loose coupling, and why is it important?
+6. Design Patterns
+- Have you worked on design patterns?
+- Explanation of the Singleton Design Pattern.
+- How to decide if a class should be a singleton.
+- Explanation of the Builder Design Pattern.
+7. Testability and Dependency Injection
+- How dependency injection improves testability.
+8. Spy vs Mock
+- What is the difference between `Spy` and `Mock` in testing?
+9. Multithreading in Java
+- Difference between `Runnable` and `Callable`.
+10. Service Discovery
+- Use and importance of service discovery in microservices.
+11. Microservices
+- Advantages of microservices.
+- Disadvantages of microservices.
+- Challenges faced while working with microservices.
+12. Circuit Breaker Pattern
+- How does a circuit breaker work in microservices?
+13. Authorization vs Authentication
+- Difference between these two concepts.
+14. API Gateway
+- Why is an API Gateway needed?
+15. Microservices Interaction
+- How do two microservices communicate with each other?
+16. Adapter Design Pattern
+- How to create an adapter for different providers.
+- Why use an adapter instead of directly using a model that a provider understands.
+17. Request Lifecycle
+- How does the lifecycle of a user request work?
+- User authentication and mobile number verification.
+18. Viewing Service Provider Plans
+- How users view service provider plans.
+- Handling and displaying many plans.
+19. Database for Strings
+- Best underlying database for handling string-based data.
+20. Search Functionality
+- How to search for service provider plans with exact or partial matches.    
+
+
+
+
+Common Question of Every Interview Java Core (OOP + Basics)
+What are the 4 pillars of OOP? (Encapsulation, Abstraction, Inheritance, Polymorphism)
+Difference between abstraction vs encapsulation.
+Method overloading vs method overriding.
+What is a constructor? Types of constructors.
+Difference between final, finally, finalize.
+What is a static block?
+Why String is immutable?
+Difference between String, StringBuilder, StringBuffer.
+What is a marker interface? (Serializable, Cloneable)
+How many objects created in this Java code? (Trick questions)
+🟦 Java Multithreading & Concurrency
+What is a thread?
+What is synchronization?
+What is deadlock? How to avoid deadlock?
+What is volatile keyword?
+Difference between volatile vs synchronized.
+ThreadLocal — what is it used for?
+Difference between process vs thread.
+🟦 Java Collections
+Difference between List, Set, Map.
+HashMap internals (Java 8 tree structure).
+Difference between HashMap vs ConcurrentHashMap.
+Fail-fast vs fail-safe iterators.
+Comparable vs Comparator.
+Internal working of ArrayList.
+🟦 Java 8 (Very Important)
+What are functional interfaces?
+What is Stream API?
+Lambda expressions.
+Optional class use.
+Method references.
+Parallel streams.
+🟦 Spring / Spring Boot
+Difference between @Component, @Service, @Repository, @Controller.
+Autowiring types.
+What is @Transactional? Isolation levels.
+How to disable auto-configuration in Spring Boot?
+@ControllerAdvice & global exception handling.
+How to secure REST API (JWT + roles + filters).
+Spring Boot Actuator – why used?
+Bean vs Component.
+🟦 Spring JPA / Hibernate
+Entity relationships (OneToOne, OneToMany, ManyToMany).
+Difference between get() vs load().
+Why Hibernate uses proxies?
+How to create custom exception?
+How to handle lazy loading exceptions?
+JPA repository methods.
+Difference between Page & Slice.
+
+🟦 Microservices Architecture
+What is API Gateway?
+What is Load Balancer?
+How microservices communicate? (REST, Kafka, gRPC)
+Circuit breaker pattern.
+Saga pattern.
+Service registry (Eureka).
+Why do we need configuration server?
+Rate limiting (Bucket4j, Redis).
+
+🟦 React / Angular (Full Stack)
+React
+What are hooks? (useState, useEffect, useMemo)
+Controlled vs uncontrolled components.
+What is Redux? Role of reducers.
+What is virtual DOM?
+Code splitting, lazy loading.
+Performance optimization.
+
+
+Angular
+What is data binding?
+What is dependency injection in Angular?
+Lazy loading of modules.
+RxJS — Observable vs Promise.
+How to fetch API using HttpClient?
+What is NgRx & state management?
+
+
+🟦 SQL
+Difference between WHERE vs HAVING.
+Types of JOINs (Inner, Left, Right, Full).
+GROUP BY with examples.
+Stored procedures — how to call from Java.
+Write query to find 2nd highest salary.
+Window functions.
+
+🟦 DevOps / Cloud
+What is Docker?
+What is containerization?
+What is CI/CD?
+Difference between Git merge vs rebase.
+Azure basic services (App Service, VM, Storage).
+How to handle deployment issues?
+
+🟦 Coding Questions (Most Asked)
+Reverse a string without using built-in methods.
+Remove duplicates from a string / list.
+Find second highest number.
+Merge two arrays/lists.
+Longest substring without repeating characters.
+Check palindrome.
+Find frequency of characters.
+Use Stream API to filter/map/sort.             
+
+
+
+
+interview questions
+1.What is oops
+2.How you are implementing oops in your project
+3.Sql joins, sub queries, constraints
+4.Coding problem on string array
+5.Project architecture
+6.Agile methodology
+7.Java basic question: why string are immutable, difference between string, string buffer, string builder, what is collection, difference between list, set, map            
+
+
+
+Java Backend Developer Self intro
+Which java version used in project Which gateway used About AWS Have you used Linked list in your project and
+why List .of ( "a", "c","f","g","k",) List .of ( c","f","g","k",) Find unique elements Which services you have worked on your project Which databases used All are scenario based questions What happens if u divide an integer by zero ?
+
+What is Dispatcher Servlet?
+What r d advantages of micro services?
+How do u send notifications between micro services?
+What is JWT?
+What is the difference btw access token and refresh token?
+Why did you choose MongoDB?
+how do u connect to an S3 bucket?
+group By concept in Stream APi
+Which Java version used and why?          
+
+
+List of Questions with Codes
+1. Recursive Function Output
+What will be the output of the recursive function foo(int a)?
+public void foo(int a) {
+System.out.print(a % 10);
+if (a % 10 != 0) {
+foo(a / 10);
+}
+System.out.print(a % 10);
+}
+// Output for foo(123): 3210123
+2. Abstract Class Compilation Error
+Which line causes a compilation error in the following code?
+abstract class Bank {
+private abstract void withdraw(); // Line 1
+abstract void deposit();
+public void balance() {} // Line 2
+}
+class Office extends Bank { // Line 3
+void deposit() { // Line 4
+// Implementation
+}
+}
+// Compilation error at Line 1: Abstract methods cannot be private.
+3. Delivery Route Optimization
+Find the first position where the sum of distances before and after is equal.
+public class DeliveryRouteOptimization {
+public static int findEquilibriumIndex(int[] distances) {
+int totalSum = 0, leftSum = 0;
+for (int distance : distances) {
+totalSum += distance;
+}
+for (int i = 0; i < distances.length; i++) {
+int rightSum = totalSum - leftSum - distances[i];
+if (leftSum == rightSum) {
+return i + 1;
+}
+leftSum += distances[i];
+}
+return -1;
+}
+public static void main(String[] args) {
+int[] distances = {2, -2, 3, 8, -2};
+System.out.println(findEquilibriumIndex(distances)); // Output: 3
+}
+}
+4. On-Stage Performer Arrangement
+Arrange performers in a wave-like pattern where values alternate between high and low.
+import java.util.Arrays;
+class Solution {
+public static void rearrangeInWavePattern(int[] performers) {
+int n = performers.length;
+for (int i = 0; i < n; i += 2) {
+if (i > 0 && performers[i] < performers[i - 1]) {
+int temp = performers[i];
+performers[i] = performers[i - 1];
+performers[i - 1] = temp;
+}
+if (i + 1 < n && performers[i] < performers[i + 1]) {
+int temp = performers[i];
+performers[i] = performers[i + 1];
+performers[i + 1] = temp;
+}
+}
+}
+public static void main(String[] args) {
+int[] performers = {1, 2, 3, 4, 5};
+rearrangeInWavePattern(performers);
+System.out.println(Arrays.toString(performers)); // Output: [2, 1, 4, 3, 5]
+}
+}
+5. Find Second Highest Salary
+Find the second-highest salary in the Employee table.
+-- Using Subquery
+SELECT MAX(salary) AS SecondHighestSalary
+FROM Employee
+WHERE salary < (SELECT MAX(salary) FROM Employee);
+-- Using DISTINCT and LIMIT
+SELECT DISTINCT salary AS SecondHighestSalary
+FROM Employee
+ORDER BY salary DESC
+LIMIT 1 OFFSET 1;                                       
+
+
+
+
+HCL - Queries and Answers
+1. Iterator vs ListIterator
+Answer: Iterator traverses elements one way; ListIterator traverses both ways. ListIterator can
+modify elements and get indexes, while Iterator cannot.
+2. Where vs Having
+Answer: WHERE filters rows before grouping; HAVING filters grouped data. Use WHERE for raw
+conditions and HAVING for aggregates.
+3. JUnit Exception
+Answer: Use assertThrows to test exceptions in JUnit:
+assertThrows(Exception.class, () -> { methodCall(); });
+4. @Qualifier
+Answer: @Qualifier helps Spring identify specific beans when multiple exist. Use it alongside
+@Autowired.
+5. Where to define the scope of beans
+Answer: Define the scope (singleton, prototype) using @Scope annotation in Spring. Example:
+@Scope("prototype")
+@Bean
+public MyBean myBean() {}
+6. RestTemplate
+Answer: RestTemplate in Spring is used for HTTP communication with APIs. It simplifies RESTful
+requests like GET, POST.
+7. JPA Fetch Types
+Answer:
+- EAGER: Fetch related data immediately.
+- LAZY: Fetch related data on-demand.
+8. Cascading in JPA
+Answer: Cascade operations (like PERSIST, MERGE) propagate from parent to related entities,
+ensuring consistency.
+9. Git Commands
+Answer: Common Git commands:
+- git clone: Clone repo.
+- git commit: Save changes.
+- git push: Push commits.
+10. Stream API
+Answer: Stream API in Java 8 processes collections with operations like filtering, mapping, and
+reducing.
+11. Lambda
+Answer: Lambda expressions in Java 8 provide concise syntax for functional interfaces.
+12. Collection
+Answer: Collection is a framework in Java for data structures like List, Set, Queue, and operations
+like search and sort.
+13. Other patterns except Singleton
+Answer: Design patterns include Factory, Builder, Observer, and Decorator.
+14. Second highest salary using SQL query with name and salary
+Answer:
+SELECT name, salary FROM employees
+WHERE salary = (SELECT MAX(salary) FROM employees WHERE salary < (SELECT MAX(salary)
+FROM employees));
+15. Mocking usage
+Answer: Mocking in unit testing simulates dependencies using frameworks like Mockito.
+16. Building the software JAR file
+Answer: Use Maven mvn package, Gradle, or jar commands for JAR creation.
+17. Define dependency
+Answer: Dependencies are external libraries needed in projects, defined in pom.xml (Maven) or
+build.gradle (Gradle).                             
+
+
+
+
+
+1. Hibernate Caching
+2. Spring Boot annotations
+3. OOPS concepts
+4. SQL questions
+5. SQL Joins
+6. Primary Key vs Foreign Key
+7. Normalization
+8. Request Body vs Path Variable
+9. Dependency Injection
+10. Coding Questions
+11. Access modifiers                    
+
+
+
+
+
+Summary of Questions and Answers
+1. Serialization
+Converts objects into byte streams for storage or transfer, making them platform-independent.
+Serializable interface ensures object state is preserved, enabling later deserialization for reuse.
+2. Runnable vs Callable
+Runnable runs tasks without returning results or throwing checked exceptions. Callable supports
+task execution with a return value and can throw checked exceptions, suitable for multithreaded
+environments.
+3. UNION vs UNION ALL
+UNION merges results from queries, removing duplicates. UNION ALL also merges but keeps
+duplicates, making it faster. Both must have the same number of columns.
+4. CASE in SQL
+Conditional statement returning different results based on conditions. Useful for dynamic queries,
+categorizing data, or applying conditions in SELECT, WHERE, and ORDER BY.
+5. Dependency Injection
+Design pattern where objects receive dependencies externally, improving modularity and testability.
+In Spring, DI is achieved using annotations like @Autowired or XML configuration.
+6. Send from Controller to JUnit
+Use MockMvc in tests to simulate HTTP requests, interact with controllers, and validate responses,
+enabling seamless testing of Spring controllers' behavior and logic.
+7. @Primary in Spring
+Marks a bean as the default when multiple beans of the same type exist, resolving ambiguity during
+autowiring unless overridden with @Qualifier. Ensures a default choice for DI.
+8. Bean Scope Definition
+Define bean scopes (singleton, prototype, etc.) using @Scope in annotations or scope attribute in
+XML. It controls bean lifecycle and usage in Spring.
+9. @DispatcherServlet
+Core Spring MVC component, a front controller handling all HTTP requests. Maps URLs to
+controllers, resolves views, and integrates with Spring's web components.
+10. PathVariable vs RequestParam
+PathVariable extracts values from URL paths; RequestParam extracts query string parameters. Use
+PathVariable for resource identification and RequestParam for filtering or optional inputs.
+11. Cascading
+Automatically propagates operations (e.g., persist, delete) from parent entities to related entities in
+JPA relationships. Simplifies operations by reducing manual management of dependent entities.
+12. Primary Keys
+Unique, non-null identifiers for database table records. They enforce uniqueness, ensure record
+retrieval, and can be simple (single column) or composite (multiple columns).
+13. Undo Commit in Git
+Use git reset (--soft, --mixed, --hard) to undo commits locally, or git revert to create a new commit
+reversing changes, preserving history in shared repos.                        
+
+
+
+
+
+
+List of Questions and Queries
+1. Abstraction in Java
+2. When you use interface?
+3. When we use abstract class or normal class?
+4. Depending on the input, you have the three implementations. So, all these three implementations
+will be there in how many classes?
+5. Singleton design pattern
+6. Spring Boot design pattern
+7. Dependency injection
+8. Loose coupling
+9. Tightly coupled vs loosely coupled
+10. If Spring, you have an interface, and you want to inject the dependency into another class, which
+type of reference will you use in that class?
+11. Is a vs has a in table?
+12. Which one is recommended?
+13. Steps to implement a GET endpoint in a RESTful API?
+14. Primary key in databases
+15. Primary key will have the index, or do we need to create an index for primary key?
+16. What is JWT token?
+17. Diamond problem in Java
+18. What do you know about the collection framework and types of maps in Java?
+19. HashMap vs TreeMap performance?
+20. Custom object sort by TreeMap
+21. Comparator vs Comparable in a table
+22. How is equivalence worked when comparing two objects in Java?
+23. What happens if exception handling is not done?
+24. Longest substring without repeating characters (e.g., given input 'abcabcbb', output should be 3)
+25. How to implement the longest substring without repeating characters using Java 8?
+26. Optimize the longest substring without repeating characters solution.
+27. List of questions and queries I have asked above?                                           
+
+
+
+
+
+
+1. What is today's date?
+2. Spring Boot version?
+3. Compatible version for Spring Boot 3?
+4. What all concepts have you leveraged in your project?
+5. What is a Service Registry?
+6. Have you worked on multi-threading scenarios in your project?
+7. How do you create a thread pool?
+8. How do you manage multiple threads to handle requests?
+9. What is thread communication?
+10. How to segregate even and odd numbers in an array without using a string array?
+11. How to do it using Java 8?
+12. Explain segregation logic.
+13. Difference between Future and CompletableFuture in a table format.
+14. What is the @Qualifier annotation in Spring?
+15. What does it mean to have multiple beans of the same type or interface in Spring?
+16. In a many-to-many relationship, how many tables are created in the database?
+17. What is a distributor transaction in microservices?
+18. How does an API Gateway work? Can you explain?
+19. How do you decide which URL should route to which microservice?            
+
+
+
+List of Questions
+1. What is joining? Is there a utility message? Uh, ma'am
+2. Components of REST API
+3. Idempotency
+4. Given a sentence, reverse each word of the same eg. Input: Mary had a little lamb
+DesiredOutput: yram dah a eltil mal
+5. What will happen this query 2 times?
+6. Significance of Annotation - Application Scoped - Where would you use it or have you used it?
+7. Access only, so you define one of these called access, and it has two attributes, id and name and
+type here. So if you define the application scope over this beam, then what would be the impact?
+8. Assert properties
+9. In database
+10. EC2 vs Virtual Machine in table
+11. While working on S3, what is the use case for which you have used S3 bucket?
+12. End slide messages
+13. How was the interview and to improve
+14. Give me list of the questions I have asked above                
+
+
+
+
+
+1. What is checked & unchecked exception?
+2. Difference b/w HashMap & ConcurrentHashMap
+3. Internal working of HashMap
+4. What is difference b/w Runnable & Callable
+5. ArrayList vs LinkedList
+6. Map vs HashMap vs HashSet
+7. StringBuilder vs StringBuffer
+8. How to create Immutable class
+9. What is multi Threading
+10. Shallow copy vs Deep copy
+11. Function Interface
+12. What is new features introduced in Java 8 & Java 17
+13. Stream API coding Question (find repetitive no.)
+14. Deadlock in Java (Thread)
+15. Comparator vs Comparable
+
+
+*SQL*
+1. What is Join in SQL
+2. What is ACID properties
+3. Find out 2nd highest salary of an employee
+4. What is indexing
+1. What is Servlet & Servlet factory
+2. What is 1st level cache & 2nd level cache
+3. What is lazy loading & Eager loading
+4. What is N+1 problem
+5. What is diff. b/w @Autowired @Inject() Spring boot
+6. What is View?
+7. What is Normalization
+8. What is Hibernate
+*Spring*
+1. What is Spring IOC container
+2. Spring Life cycle
+3. What is Application Context
+4. What/how many types of dependency injection
+5. How use Spring boot annotating scenario based Question
+*Code Review & Testing*
+1. How you Review the code at production Level
+2. How you optimize the code
+3. How you do or monitor logs
+4. How im Testing (Junit) & How you write test code for private Method              List of Questions Asked by the User
+1. What is the date today?
+2. What is the time?
+3. Java 8 features vs Java 17 in table.
+4. Java 17 features.
+5. Examples of sealed classes.
+6. Real life example of sealed classes.
+7. Functional interface vs default method in table.
+8. Functional interface real life example.
+9. Another example of functional interface.
+10. Comparator vs comparator in table.
+11. Which is better to use for sorting?
+12. Internal workings of the HashMap.
+13. Duplicate values in HashMap.
+14. If we are going to put an element into the same key in HashMap, how will it behave?
+15. HashMap vs HashSet in table.
+16. Does the HashSet allow null values?
+17. What about exception handling and hierarchy of exceptions?
+18. Flow chart for exception hierarchy.
+19. Checked vs unchecked exceptions examples.
+20. Have you worked on the framework Spring-PyBoot? Tell me the difference between Spring and Spring 21. Spring vs Spring Boot in table.
+22. Annotations in Spring Boot.
+23. Spring Boot application annotations and their work.
+24. What about the @Profile annotation in Spring Boot?
+25. JDBC vs Hibernate in table.
+26. How to configure database connection in microservices using Hibernate?
+27. What are the mappings in Hibernate?
+28. Components to map in Hibernate.
+29. What are the design patterns in Java?
+30. Example of Singleton design pattern.
+31. Can you give me any example for Singleton which we have in Java?
+32. What is StringFly?
+33. What is the example for Singleton?
+34. In a program, I have a string and I need to count the occurrences of a letter in that string. Write a program               Java 8 parallel streams utilize multiple threads to process data concurrently, thereby potentially improving performance for suitable operations. Here's how it works:
+1. Fork/Join Framework:
+Parallel streams internally use the Fork/Join framework, introduced in Java 7, for managing threads.
+This framework uses a thread pool called the "common pool" by default.
+2. Common Thread Pool:
+The common pool's size is typically one less than the number of available processor cores.
+This pool is shared by all parallel streams within the application unless a custom pool is specified.
+3. Data Splitting:
+When a parallel stream is initiated, the data is divided into smaller substreams or chunks.
+Each substream is then processed by a separate thread from the common pool.
+4. Parallel Processing:
+The operations within the stream pipeline (e.g., map, filter, reduce) are executed concurrently on these substreams.
+This parallel execution can significantly reduce processing time, especially for large datasets or computationally intensive tasks.
+5. Results Combination:
+Once the processing of substreams is complete, the intermediate results are combined to produce the final result.
+6. Thread Management:
+The Fork/Join framework manages thread creation, scheduling, and task stealing (when a thread finishes its task, it can take tasks from other threads' queues).
+This abstracts away the complexities of thread management, allowing developers to focus on the logic of the stream operations.
+7. Considerations:
+Parallel streams are most beneficial for CPU-bound tasks and when the order of processing is not critical.
+They might not be suitable for I/O-bound operations or situations where the splitting of data is inherently costly.
+It is important to avoid modifying the collection while operating on it with parallel streams to prevent thread contention.
+Using parallel streams for network calls should be avoided as it might choke the application because it utilizes threads from the same pool. 
+
+
+
+Java Basics and Core Concepts
+What is the concept of immutability in Java?
+How is an immutable object different from a thread-safe object?
+What is the String pool in Java?
+When exactly is a particular String object deleted from the String pool?
+What is a transient variable in Java?
+What is the use of the static keyword in Java?
+Multithreading and Concurrency
+How does the volatile keyword ensure thread safety?
+What is the difference between a synchronized block and the Lock interface?
+How does ConcurrentHashMap manage thread safety?
+Collections and Data Structures
+How is a Many-to-Many relationship mapped in JPA using composite keys?
+How to handle IDs in a Many-to-Many relationship in JPA?
+Functional Programming
+What is a functional interface in Java?
+What are predefined functional interfaces in Java?
+Spring and Spring Boot
+What is the Spring Framework?
+What is the difference between Spring and Spring Boot?
+What is the use of @EnableAutoConfiguration in Spring Boot?
+What is the use of the @Transactional annotation in Spring?
+Patterns and Architectural Concepts
+What is the Factory Design Pattern?
+What is the Singleton Design Pattern?
+JPA and Database Access
+What are the advantages of JPA over raw JDBC?
+How is caching implemented in Java applications?
+How frequently does cached data get refreshed?
+APIs and Communication
+What is a REST API?
+What are the different HTTP methods used in a REST API?
+JSON and XML
+What are the pros of using JSON objects instead of XML?
+Java Garbage Collection
+What is the difference between serial and parallel garbage collection in Java?
+What is the concept of a memory leak in Java, and how can it be resolved?
+What is a class loader leak in Java?
+Logging and Monitoring
+How important is logging in Java frameworks?
+Monolithic vs. Microservices
+What is the difference between Monolithic and Microservices architectures?
+Thread Pool and Executors
+What is the role of the ExecutorService?
+What is the concept of a thread pool in Java?
+Coding Problems
+How to find the first non-repeating character in a string?
+What is the use of getOrDefault() in Java?
+Write Java code to switch the case of each character in a string without using predefined methods.
+Write Java code to transform a string by identifying if a character is uppercase or lowercase and flipping it. Core Java Interview Questions
+What are JDK, JRE, and JVM?
+Explain the four pillars of OOP.
+What is the difference between String, StringBuilder, and StringBuffer?
+Explain how HashMap works internally.
+What is final, finally, and finalize()?
+Explain method overloading vs. method overriding.
+Difference between abstract class and interface.
+What is garbage collection, and how does it work?
+Explain access modifiers in Java (private, protected, public, default).
+What is the difference between == and equals()?
+Collections Framework
+Difference between ArrayList and LinkedList.
+How does HashMap differ from Hashtable?
+What is ConcurrentHashMap, and how does it work?
+Difference between List, Set, and Map.
+What is fail-fast vs. fail-safe in collections?
+How does TreeMap maintain order?
+Explain how HashSet works internally.
+Multithreading & Concurrency
+Difference between Runnable and Callable.
+Explain thread lifecycle in Java.
+What is synchronization?
+What is volatile, and how does it work?
+What is deadlock, and how can it be avoided?
+Explain wait(), notify(), and notifyAll().
+What are thread-safe classes in Java?
+Java 8 Features
+Explain lambda expressions and functional interfaces.
+What are Streams API methods like map(), filter(), and reduce()?
+What are method references in Java 8?
+How does Optional work?
+Difference between forEach(), map(), and filter().
+Exception Handling
+Difference between checked and unchecked exceptions.
+How does try-catch-finally work?
+Difference between throw and throws.
+How do you create a custom exception?
+Spring Boot Interview Questions
+Spring Core & Spring Boot Basics
+What is Spring Boot, and how is it different from Spring Framework?
+Explain Dependency Injection (DI) in Spring.
+What are Spring Boot starters?
+What is the purpose of application.properties?
+Explain the Spring Boot application lifecycle.
+Spring Boot Annotations
+Difference between @Component, @Service, @Repository, and @Controller.
+How does @Autowired work?
+Explain @RestController vs. @Controller.
+What is @SpringBootApplication, and why is it used?
+How is @Bean different from @Component?
+Spring Data JPA
+What is Spring Data JPA, and why is it used?
+Difference between CrudRepository, JpaRepository, and PagingAndSortingRepository.
+How do you define custom queries using @Query?
+Difference between save() and saveAndFlush().
+What are the important annotations in JPA (@Entity, @Table, @Id, @GeneratedValue)?
+Spring Boot Security
+How do you secure a Spring Boot application?
+What is JWT, and how is it implemented?
+What is the difference between authentication and authorization?
+Explain how Spring Security works internally.
+What is @PreAuthorize and @PostAuthorize?
+Spring Boot REST API
+What is a REST API, and how does Spring Boot support it?
+Explain @RequestMapping, @GetMapping, @PostMapping.
+How do you handle exceptions in a REST API?
+How do you validate input data in Spring Boot?
+Explain the difference between @PathVariable and @RequestParam.
+Spring Boot Actuator & Monitoring
+What is Spring Boot Actuator?
+How do you enable and customize Actuator endpoints?
+How do you monitor a Spring Boot application?
+Database & JPA Questions
+Difference between SQL and NoSQL databases.
+How does Hibernate manage database relationships?
+What is the difference between EntityManager and Session?
+What are database transactions, and how are they managed in Spring Boot?
+What is the N+1 query problem, and how can you avoid it?
+Microservices Interview Questions
+What is a microservice?
+How does Spring Boot support microservices?
+What is service discovery in microservices?
+What is API Gateway, and how does it work?
+How do you implement load balancing in microservices?
+What are pros and cons of microservices vs. monolithic architecture?
+Explain Circuit Breaker in microservices.
+How does Eureka Server work in Spring Cloud?           
+
+
+
+Updated Questions
+1.Comprable and comprator return type
+2.equl and hashcode
+3.I have two digit numbers on it. From the list of numbers, it should bring only those numbers that are starting with 1. using java 8.
+4.abstract vs interface
+5.spring security config
+6.what delivery methology
+7.Message Key in Kafka
+8.Difference betn meesage vs event
+9.What is a Consumer?
+10.Syncronous and a Asyncronous
+11.Notification Engine
+12.what difference microservices i use in my project
+13.project architecture
+14.angular advantage
+15.I have a CheckKeyException. I have a class. So, in child class, how I need to handle the CheckKeyException? Let's say, I have an inheritance from pad to child class. Okay. So, in pad class, I have a method. I have a CheckKeyException. Do I need to handle child class as well?
+16.Demon thread
+17.default garbage collector.
+18.default method
+19.regards map what is method
+20.java 8 feture
+21.I am having an API, I am calling the API, so the API should do the process, no need to wait to give the response. So, how can I achieve this one?
+22.How Microservices Communicate?
+23.How to manage API security & authentication
+24.who provide data for frontend?
+25.purpose of angular?
+26.how APIs are used in your project?
+27.What is a Custom Query?
+28.How do you write your queries in Spring Boot application?
+29.@RequestMapping vs @GetMapping
+30.What are Stereotype Annotations?
+31.What is a Bean?
+32.@Component?
+33.When I call a method in a Spring Boot application (e.g., a REST API), how exactly does Spring Boot run that method under the hood?
+34.Suppose I have an employee class and I have this ID name, age, gender, department, year of joining, and salary. I just want to find out that how many male and female employees are working in female and mail in this work?
+35.Whenever we are storing the data in RAM, using PUT method, key-value method, it is storing in the bucket form, right? So, suppose you have an employee object, employee object, employee class is there, and you are storing that into HashMap, with different employee values as, consider it as band level or anything, okay? So, in that case, whenever you are calling, you get that value, okay? So, I mean, is there any, there will be a chance of a hashing for data, right? HashMap. So, how HashMap converts hashing for data?
+36.final finaly finalize
+37.How to handle exception in spring boot.
+38.What is a Partition?
+39.What is ZooKeeper?
+40.Difference between interface and abstraction -when to use what
+41) design pattern you worked upon
+42) what is singleton pattern , advantages how to implement
+43) i have a class , and hashMap,how to prevent hashmap from adding further elements into it
+44)what is immutable class, advantage
+45) Restcontroller, what are the rest api types When will use which call with scenario
+46) application is facing sudden downtime or failure
+47) what are the logging levels in application
+48) what is graphql, how will you implement and what are the advantages
+49) how will you handle the exceptions in api
+50) do you know any sorting algorithm
+
+
+Microservices & Java Interview Questions
+1. HashMap vs ConcurrentHashMap
+2. Java Stream API
+3. Spring Auto Configuration
+4. Difference between @Component and @Service
+5. How services communicate in Microservices
+6. How you handle transactions across two microservices
+7. Difference between JUnit 4 and JUnit 5
+8. Purpose of common Spring Boot annotations
+9. Functional Interface in Java
+10. Singleton Design Pattern
+11. Migration project experience
+12. Difference between == and .equals()
+13. Abstract class vs Interface
+14. Monolith vs Microservice
+15. How do you build business logic for large-scale banking app
+16. RESTful API concepts
+17. API Security
+18. Ensuring security in APIs
+19. Kafka advantages in distributed systems
+20. SOLID Principles
+21. Write Spring Boot REST API endpoint /orders/{id}
+22. ExecutorService usage in Java (multithreading example)
+23. Java Memory Model & Garbage Collection
+24. Asynchronous vs Synchronous processing
+25. Event Driven Architecture
+26. Design patterns used in Hotel Management System project
+27. Docker: Reducing Docker image size
+28. Problems faced in initial Spring Boot setup & debugging
+29. Handling circular dependency in Spring Boot
+30. How to debug slowness in Java application
+31. Rate limiting in API Gateway implementation
+32. Data consistency maintenance in microservices
+33. Security in REST APIs (Authentication & Authorization)
+34. Real example of Authentication vs Authorization
+35. Microservice communication overhead scenarios
+36. How to request/reconsume data in Kafka
+37. Handling Kafka consumer not running
+38. Why Kafka over traditional queue
+39. AWS SQS Queue (vs Kafka)
+40. JUnit - Why we need Code Coverage   
+
+
+
+What is JasperReports?
+Answer: JasperReports is an open-source Java reporting tool that helps create dynamic, pixel-perfect reports. It supports exporting reports to various formats, such as PDF, HTML, Excel, Word, and CSV. It is widely used for generating reports in enterprise applications due to its ease of integration with Java frameworks.
+---
+2. What are the key features of JasperReports?
+Answer:
+Cross-platform compatibility: Works on any operating system supporting Java.
+Multiple output formats: PDF, HTML, Excel, CSV, Word, etc.
+Subreports: Allows embedding other reports into a main report.
+Integration: Can integrate with Spring, Hibernate, and other frameworks.
+Dynamic reports: Supports parameters, datasets, and expressions to customize report content.
+Charting support: Supports pie charts, bar charts, line charts, etc.
+How do you handle report pagination in JasperReports?
+Answer: Pagination in JasperReports is automatically handled based on the page size defined in the JRXML file. You can adjust:
+Page height and width.
+Margins (top, bottom, left, right).
+<pageHeader>
+<band height="50">
+<!-- Page header content -->
+</band>
+</pageHeader>
+Can JasperReports be used with NoSQL databases?
+Answer: Yes, JasperReports can connect to NoSQL databases (like MongoDB) by using custom adapters or third-party libraries to fetch data and convert it into a JRDataSource.
+Try-Finally vs Try-With-Resources
+Try-Finally
+Definition: Ensures resources are closed or cleaned up manually using a finally block.
+Try-With-Resources (Java 7+)
+Definition: Automatically closes resources that implement the AutoCloseable interface.
+Java 8 inbuilt features: to handle null pointer exceptions (string null)
+Using Objects.isNull() or Objects.nonNull() (Java 8+):
+Avoiding NullPointerException: Use Optional in Java 8+:
+import java.util.Optional;
+String str = null;
+String result = Optional.ofNullable(str).orElse("Default Value");
+System.out.println(result);
+Passing a null String directly to Integer.parseInt() throws a NumberFormatException.
+2. To generate a NullPointerException, invoke a method like .length() or .toString() on a null object.
+Summary
+1. Wrapper Classes allow primitives to behave like objects.
+Issues: NullPointerException, NumberFormatException.
+2. Common Exceptions:
+NullPointerException: Occurs during unboxing of null.
+NumberFormatException: When parsing invalid numeric strings.
+ClassCastException: Improper object casting.
+3. Errors:
+StackOverflowError: Infinite recursion.
+OutOfMemoryError: Insufficient memory.
+Always handle exceptions gracefully using try-catch blocks and avoid causing errors through careful coding practices.
+Why is the POST HTTP Method Used for Login Functionality?
+The POST method is used for login functionality due to the following reasons:
+1. Security:
+Sensitive Data: When logging in, credentials (username/password) are sent to the server. Using POST ensures data is sent in the request body, not in the URL, reducing the risk of exposure in browser history, logs, or caching systems.
+Encrypted Transmission: POST works well with HTTPS, ensuring the credentials are encrypted during transit.
+How to Get Username from Request Body
+To get the username from the request body in a Java-based web application (e.g., using Spring Boot), follow these steps:
+---
+1. Using @RequestBody Annotation
+When the client sends a POST request with credentials (e.g., username and password) as JSON, you can map the request body to a Java object.
+Key Notes:
+@RequestBody maps the JSON payload in the request body to the LoginRequest class.
+You can access the username using the getter (getUsername()).
+---
+2. Using HttpServletRequest
+If you are not using Spring Boot, you can extract data from the request body manually using HttpServletRequest.
+Summary
+POST is used for login because it securely transmits credentials in the request body.
+In Spring Boot, use the @RequestBody annotation to directly map the request payload to a Java object.
+In traditional servlets, read the input stream manually and parse the JSON data to retrieve the username.
+Extract Information (e.g., Username) from JWT Token Using getPrincipal Method
+In a Spring Security project, JWT (JSON Web Token) is often used for stateless authentication. When JWT is used, Spring Security creates an Authentication object where you can call getPrincipal() to extract the authenticated user's details.
+Steps to Extract Username from JWT Using getPrincipal()
+1. Retrieve the Authentication Object: Spring Security stores the authenticated user in the Security Context. You can access it using SecurityContextHolder.
+2. Call getPrincipal():
+The getPrincipal() method retrieves the currently logged-in user.
+If using JWT, getPrincipal() may return the username, user ID, or a UserDetails object, depending on the implementation.
+Summary
+1. JPA Repository: Abstracts database interaction using entities and JPQL.
+2. Native Queries (nativeQuery = true/false): Use nativeQuery = true to execute raw SQL queries for flexibility; default (false) uses JPQL.
+3. ORM: Simplifies database interaction by mapping Java objects to database tables.
+4. Pagination: Use Pageable to implement pagination with limit and offset; for better performance, use keyset pagination.
+5. Indexing: Critical for query performance, especially when dealing with large datasets; consider keyset indexing for efficient pagination.
+Summary:
+B-tree: Efficient data structure used in databases for fast search, insert, and delete.
+HikariCP: High-performance JDBC connection pool for faster database interactions.
+if vs switch: Use switch for discrete values and if for complex conditions.
+OOM Errors: Caused by memory issues; can be avoided by optimizing memory usage.
+String i.equals(null): Results in NullPointerException, so always check for null before calling equals().
+Pagination: Use limit and offset to split large datasets into pages.
+JWT: Used for secure, stateless authentication between frontend and backend.
+Angular Resolver and Guard: Used for pre-fetching data and protecting routes based on conditions.
+
+
+
+Java, Spring Boot, Microservices Interview
+Questions (Categorized)
+Core Java
+1 Explain the difference between final, finally, and finalize().
+2 What is the difference between HashMap and ConcurrentHashMap?
+3 In a HashMap, what happens if equals() is overridden but hashCode() is not?
+4 How can you make a class immutable in Java?
+5 What is the difference between String, StringBuilder, and StringBuffer?
+6 What is the difference between == and equals()?
+7 Why are Strings immutable in Java?
+8 What is the difference between JDK, JRE, and JVM?
+9 What are access modifiers in Java?
+10 What is the difference between an abstract class and an interface?
+11 What is the difference between deep copy and shallow copy?
+12 What is the purpose of wrapper classes in Java?
+13 What is the difference between Comparable and Comparator?
+14 What is the difference between Iterable and Iterator?
+Java Collections & Concurrency
+1 What is the Java Collection Framework, and why do we use it?
+2 What is the difference between List, Set, and Map?
+3 Explain the internal working of HashMap.
+4 How can you control concurrent access in collections?
+5 Can we store different data types in a collection? If not, how can we store the same data type in
+a List object?
+Java Streams & Functional Programming
+1 What is the difference between map() and flatMap() in the Stream API?
+2 How do Streams improve backend code quality?
+Java Versions
+1 What are the differences between Java 8 and Java 17?
+2 Why do you think Java 17 is better than Java 8?
+Spring Boot Fundamentals
+1 Explain REST API from scratch. What steps would you follow to create a REST-based
+application?
+2 How does a Spring Boot application work internally?
+3 What is the purpose of the Spring IoC Container?
+4 Can we create objects using the new keyword in Spring Boot? If yes, when should we use it?
+5 Explain Dependency Injection in Spring.
+6 What is the difference between @RestController and @Controller?
+7 What is the use of @Autowired?
+8 What is the purpose of the @Bean annotation?
+9 What is the purpose of the @Qualifier annotation?
+10 What is the difference between Spring and Spring Cloud?
+Spring Security
+1 How do you secure a Spring Boot application?
+2 How do you verify whether a token is valid or not?
+3 What is the difference between Authentication and Authorization?
+Microservices Architecture
+1 Why choose Microservices architecture over Monolithic architecture?
+2 How do microservices communicate with each other?
+3 What is the difference between synchronous and asynchronous communication?
+4 What is an API Gateway, and why is it used?
+5 How does a Circuit Breaker work when a failure occurs?
+6 What is a Dead Letter Queue (DLQ)?
+7 When does Kafka call other services in a microservices architecture?
+8 How would you store logs in Amazon S3 in a microservices system?
+Spring Cloud / Communication Clients
+1 What is the difference between WebClient, Feign Client, and RestTemplate?
+Database & JPA / Hibernate
+1 Explain Eager Loading and Lazy Loading. Which one is better and why?
+2 What is the N+1 problem, and how can it be solved using JOIN FETCH and @EntityGraph?
+3 What is the difference between Optimistic Locking and Pessimistic Locking?
+4 How do you manage relationships between parent and child tables in JPA/Hibernate?
+5 How do you control transactions in Hibernate/JPA with Spring Boot?
+6 What is the difference between a Primary Key and a Foreign Key?
+7 What is an ER Diagram, and how do you design one?
+8 What database problems do developers usually face, and how do you resolve them?
+9 How have you used Optimistic Locking in a booking system?
+DTO & Application Design
+1 What is the difference between a DTO and an Entity?
+System Design / Design Principles
+1 Explain the SOLID principles.
+2 Explain the ACID properties in databases.
+Design Patterns
+1 Explain the Singleton Design Pattern.
+2 Explain the Factory Design Pattern.
+3 Explain the Strategy Design Pattern.
+Unit Testing
+1 How do you write unit test cases in a Spring Boot application?
+DevOps / Kubernetes / Monitoring
+1 How can you view logs of a running pod or container in Kubernetes? What command would you
+use?
+2 If the container has stopped running, how can you view its logs?
+3 What is Zipkin Server, and why is it used?
+4 How do you monitor a Spring Boot application?
+CI/CD & Deployment
+1 When code is pushed to GitHub and Jenkins triggers a pipeline automatically, what stages are
+typically present in the pipeline?
+2 If you need to deploy a production-ready application in AWS using Terraform, what steps or
+request would you create?
+3 How does zero-downtime deployment work in Kubernetes? 
+
+
+Company Overview:
+DXC’s emphasis on innovation and excellence to solve complex challenges, and contribute to the success of high-impact projects. DXC also focused on modernizing IT infrastructures, optimizing processes, and driving innovation through cutting-edge technologies so that it can deliver secure, scalable, and optimized solutions across public, private, and hybrid cloud environments.
+Domains:: Insurance and Health Care and Hotel Management
+—--------------------------------------------------------
+INTRODUCTION::
+My name is Darshan Nagaraju, I'm from Bangalore. I have done my Engineering in Computer science.
+I have been working at DXC Technology, Bangalore, for the past 3.5 years as a Java Developer.
+In my current role, I specialize in backend development, working with Java, Spring Boot, Spring Security, Hibernate, Microservices and RESTful APIs.
+My key project which I contributed to was Lodgify, it is a hotel search and booking application.
+This allows users to search for hotels and rooms based on location and other relevant filters.
+This creates a seamless booking experience to users while maintaining scalability and performance.”
+My responsibilities included designing and developing microservices using Spring Boot, and implementing RESTful APIs for features like hotel search, room availability, and booking features, and optimizing database interactions to enhance application performance and I also worked on integrating third-party services like payment gateways to ensure seamless transactions.
+I also have hands-on experience with MySQL, where I designed and optimized relational database schemas, wrote complex queries, and improved application performance.
+Additionally, I have worked with AWS S3 to implement image upload functionalities, ensuring efficient file storage and retrieval for better performance.
+OPTIONAL::
+Writing unit and integration tests using JUnit and Mockito to ensure high code quality.
+Contributing to CI/CD pipelines using Jenkins and Docker to streamline deployments.”
+—--------------------------------------------------------
+Project Related questions
+1 . Can you explain the architecture of the Lodgify application?
+Answer:
+The Lodgify application is built on a microservices architecture using Spring Boot. Each microservice is responsible for a specific functionality, such as hotel search, room availability, and bookings. The backend communicates with the frontend via RESTful APIs. We use MySQL for the relational database, ensuring optimized query performance. Third-party services, such as payment gatieways, are integrated to handle transactions. For file storage, such as hotel images, we implemented AWS S3 for efficient and scalable storage. CI/CD pipelines using Jenkins and Docker ensure seamless deployments.
+—--------------------------------------------------------
+2. How did you ensure the scalability and performance of the application?
+Answer:
+We implemented several strategies for scalability and performance:
+1. Optimized Database Queries: Complex queries and relational schema designs were fine-tuned in MySQL.
+2. Caching: Integrated caching mechanisms using Redis to reduce database calls.
+3. Asynchronous Processing: Used Spring Boot's asynchronous processing capabilities to handle non-blocking tasks like email notifications.
+4. Load Balancing: Deployed the application with load balancers to distribute traffic evenly across servers.
+5. Cloud Storage: Leveraged AWS S3 for efficient handling of large file uploads and retrievals.
+—--------------------------------------------------------
+3. Can you describe a challenging feature you worked on in Lodgify?
+Answer:
+One challenging feature was integrating a payment gateway for seamless transactions. It required implementing secure RESTful APIs, ensuring compliance with PCI-DSS standards, and handling edge cases like payment failures or timeouts. We used Spring Security to manage user authentication during transactions and ensured retry mechanisms for failed payments.
+—--------------------------------------------------------
+4. How did you implement file storage for hotel images in the application?
+Answer:
+We used AWS S3 to handle image uploads and storage. I implemented an efficient system to upload, retrieve, and delete images using AWS SDK. Images are stored with unique identifiers to prevent overwriting. To improve performance, we used pre-signed URLs for secure and temporary access to the images.
+—--------------------------------------------------------
+5. What techniques did you use for writing unit and integration tests?
+Answer:
+For unit testing, I used JUnit and Mockito to mock dependencies and verify the functionality of isolated methods. Integration tests were written to validate the behavior of multiple components working together. These tests included database interactions, where we used in-memory databases like H2 for simulation.
+—--------------------------------------------------------
+6. How did you handle database optimization in MySQL?
+Answer:
+I optimized the database by:
+1. Designing normalized and efficient relational schemas.
+2. Writing optimized SQL queries with proper indexing.
+3. Avoiding unnecessary joins and using EXPLAIN to analyze query performance.
+4. Implementing connection pooling using HikariCP for better resource management
+—--------------------------------------------------------
+Behavioral/Scenario-Based Questions:
+1. How do you prioritize tasks when working on multiple features or bugs?
+Answer:
+I prioritize tasks based on their impact and urgency. Critical bugs affecting user experience or business functionality are addressed first. I break down features into smaller tasks, set deadlines, and use tools like JIRA to track progress while ensuring no feature gets delayed.
+Prioritize and Plan: I would first break the feature down into smaller, manageable tasks and prioritize them based on importance and dependencies. I would estimate the time required for each task and determine the critical path.
+2. MVP Approach: Focus on delivering a Minimum Viable Product (MVP) for the feature. If there are non-essential components, I would defer them to future releases.
+—--------------------------------------------------------
+2.Can you share an instance where you improve code quality in your team?
+Answer:
+I introduced the practice of writing unit tests and using Mockito for mocking. Additionally, I conducted peer code reviews and implemented SonarQube for code quality checks, which significantly reduced bugs and improved maintainability.
+—--------------------------------------------------------
+3. How did you integrate AWS S3 in Lodgify?
+Answer:
+I used the AWS SDK for Java to integrate AWS S3. The implementation included creating buckets, setting appropriate policies for secure access, and generating pre-signed URLs for image uploads and retrievals. This ensured secure and efficient file handling.
+—--------------------------------------------------------
+4. Can you explain your experience with CI/CD pipelines?
+Answer:
+I contributed to setting up CI/CD pipelines using Jenkins. The pipeline included building the project with Maven, running unit tests, and deploying Docker containers to the server. It ensured quick and automated deployments, reducing manual intervention.
+—--------------------------------------------------------
+5. How did you manage environment-specific configurations in your application?
+Answer:
+We used Spring Profiles for managing environment-specific configurations, such as database URLs, API keys, and properties. This allowed seamless switching between environments like development, staging, and production without manual changes.
+—--------------------------------------------------------
+—--------------------------------------------------------
+To search hotels and rooms based on criteria like area and country in the Lodgify application or a similar hotel booking system, the process generally involves the following steps:
+1. Database Schema Design
+Ensure the database schema supports querying hotels and rooms based on area and country. Here's a simplified structure:
+Hotel Table: Stores hotel details like hotel name, location (country, area), and other relevant information.
+Room Table: Stores room details, such as room type, price, availability, etc.
+Location Table: Contains country and area information, which can be linked to hotels for easier querying.
+Example tables:
+Hotel Table: hotel_id, hotel_name, country_id, area_id, address, contact_info
+Room Table: room_id, hotel_id, room_type, price, availability
+Location Table: location_id, country_name, area_name
+---
+2. API Design for Hotel Search
+To search for hotels based on area and country, you can expose a RESTful API. The API should accept filters like country and area, along with optional parameters like check-in/check-out dates, number of guests, etc.
+Example API:
+GET /api/hotels/search?country=India&area=Bangalore
+The API would typically:
+Accept query parameters for country and area.
+Query the backend database to retrieve matching hotels and rooms.
+Return the relevant hotel and room details in the response.
+---
+3. Backend Logic for Searching Hotels and Rooms
+The backend logic will involve constructing a query that filters hotels based on the country and area. In a Spring Boot application, you can use Spring Data JPA or Hibernate to query the database.
+Example code for querying hotels based on country and area:
+public interface HotelRepository extends JpaRepository<Hotel, Long> {
+List<Hotel> findByCountryAndArea(String country, String area);
+}
+If you need to fetch rooms associated with hotels:
+public interface RoomRepository extends JpaRepository<Room, Long> {
+List<Room> findByHotelAndAvailability(Hotel hotel, boolean isAvailable);
+}
+---
+4. Service Layer
+In the service layer, you would handle the business logic of retrieving hotels and rooms based on the provided filters:
+6. Optional Filters
+You can extend the search functionality by adding optional filters like:
+Check-in/Check-out dates: Exclude rooms that are already booked on the specified dates.
+Room types: Filter rooms by type (single, double, suite, etc.).
+Price range: Filter hotels/rooms based on the price range.
+Rating: Search based on hotel ratings.
+Example of extended API with more filters:
+GET /api/hotels/search?country=India&area=Bangalore&checkIn=2024-12-15&checkOut=2024-12-20&roomType=Single&priceMin=50&priceMax=150
+---
+7. Caching for Performance
+For frequently searched locations or areas, you can implement caching to improve performance. You can use Redis or Ehcache to cache the results of frequent hotel searches.
+Conclusion
+By implementing a robust database schema, RESTful APIs, and efficient backend logic, you can allow users to search for hotels and rooms based on area, country, and other relevant filters. This will create a seamless experience for users looking to book hotels across different locations.
+—--------------------------------------------------------
+Scenario: Handling Integration Failures Between Microservices
+Question:
+One of the microservices in Lodgify fails to communicate with another microservice responsible for room availability. How would you troubleshoot and resolve this issue?
+Answer:
+1. Check Logs: I would start by checking the logs for both services to identify if there are any network issues, timeouts, or exceptions thrown by either microservice.
+2. Service Health: Ensure that both microservices are up and running. If any service is down, I would restart it and investigate why it went down.
+3. Verify API Contracts: Check that the API contracts between services are still valid, and verify that the endpoints are reachable and properly responding.
+4. Circuit Breaker Pattern: If there is an issue with one service being unavailable, I would ensure that a circuit breaker pattern is in place to handle failures gracefully and avoid cascading failures across services.
+5. Retry Mechanism: Implement retry mechanisms with exponential backoff to handle transient failures without overwhelming the service.
+6. Ensure Security: Verify that the services are properly authenticated and authorized to communicate with each other, especially if Spring Security or OAuth is used.
+—--------------------------------------------------------
+Scenario: Failure in Payment Gateway Integration
+Question:
+The payment gateway integration in Lodgify fails intermittently, causing booking issues for customers. How would you handle this situation to ensure that users have a seamless experience?
+Answer:
+1. Identify Root Cause: I would start by reviewing the payment gateway API logs to identify the failure patterns. The issue could be on the gateway's end, a network issue, or due to an API configuration error.
+2. Error Handling and Retry Mechanism: Implement a robust error handling system where failed payment transactions are captured and retried, possibly with exponential backoff, so customers don't experience immediate issues.
+3. User Feedback: Provide clear feedback to the user regarding the issue with appropriate error messages and options to retry or contact support.
+4. Fallback Mechanism: Implement a fallback mechanism that retries the transaction in the background while allowing the user to proceed with other actions, like viewing other hotels or rooms.
+5. Test Thoroughly: Ensure that the integration is thoroughly tested in various failure scenarios (timeouts, payment gateway downtime) to handle future failures gracefully.
+6. Monitor: Set up application monitoring using Prometheus or Datadog to alert the team whenever a payment failure rate exceeds a threshold.
+—--------------------------------------------------------
+In a project, MySQL queries and databases are commonly used for the following reasons:
+1. Storing and Managing Data:
+Persistent Data Storage: MySQL is a relational database management system (RDBMS), meaning it stores data in tables with structured relationships. This allows for efficient storage and retrieval of data such as hotel bookings, customer information, room availability, etc.
+Consistency: MySQL ensures data consistency by supporting ACID (Atomicity, Consistency, Isolation, Durability) properties, which means that database transactions are reliable and ensure the integrity of the data even in case of system failures.
+2. Efficient Data Retrieval:
+SQL Queries: MySQL uses SQL (Structured Query Language) to manage and query data. SQL allows for complex queries to retrieve and manipulate data, making it easier to filter, sort, join, and aggregate information, such as fetching hotel details, room availability, and customer reviews.
+Optimized for Complex Queries: MySQL supports advanced query features such as joins, subqueries, and grouping, enabling efficient retrieval of related data from multiple tables. For instance, when searching for hotels based on area, country, or room availability, SQL queries provide a structured approach to handle such queries.
+3. Data Integrity and Constraints:
+Data Integrity: With primary keys, foreign keys, and unique constraints, MySQL helps maintain data integrity, ensuring that only valid data is entered. For example, a hotel room cannot have an invalid hotel reference, as it would violate the foreign key constraint linking rooms to hotels.
+Relationships: MySQL allows the definition of relationships between tables (e.g., between hotels, rooms, and bookings), helping to structure the data and manage complex queries related to the relationships (like getting a list of all rooms in a specific hotel).
+4. Scalability:
+Handling Large Data Sets: MySQL is efficient at handling large data sets. With proper indexing and optimized queries, it can handle millions of records, which is crucial for applications like hotel booking systems where large amounts of data need to be processed quickly.
+Indexing: MySQL supports various types of indexes (e.g., primary key, unique index, composite index) that improve query performance, making data retrieval much faster for large datasets.
+5. Security:
+User Authentication and Access Control: MySQL allows database administrators to define user roles and privileges. Only authorized users can access, modify, or query specific tables or data, which ensures the security of sensitive information like customer details or transaction records.
+Encryption: MySQL supports data encryption, both at rest and in transit, which helps secure sensitive data from unauthorized access.
+6. Transactions and Rollback:
+Transactions: MySQL supports transactions, which allow for grouping multiple queries into a single unit of work. If one part of the transaction fails, the entire transaction can be rolled back, ensuring that the database is left in a consistent state. For example, in a hotel booking system, when a booking is made, the availability of rooms must be updated along with the creation of a booking record. If an error occurs during the process, the entire transaction can be rolled back.
+7. Flexibility in Querying:
+Ad-Hoc Queries: With MySQL, you can execute ad-hoc queries using SQL, which allows you to explore and manipulate data quickly and flexibly. This is important for generating reports or conducting analysis based on dynamic criteria (e.g., customer booking trends or room occupancy rates).
+Complex Filtering and Sorting: SQL allows for powerful filtering (WHERE), grouping (GROUP BY), and sorting (ORDER BY) capabilities. For example, you could retrieve the top 5 most popular hotels in a particular area, or sort available rooms by price or rating.
+8. Support for Advanced Features:
+Stored Procedures: MySQL allows you to create stored procedures that can encapsulate complex logic directly in the database. This helps with code reuse and modularity, and can improve performance by reducing network traffic.
+Triggers: MySQL supports triggers, which are actions that are automatically executed when certain events occur in the database (e.g., when a new booking is made, a trigger might update the availability of rooms).
+9. Reporting and Data Analysis:
+Aggregations: With SQL queries, you can perform aggregations like SUM(), AVG(), COUNT(), etc., to generate reports or analyze data. For instance, in a hotel booking application, you could use a query to calculate the total revenue from bookings over a certain period.
+Join Operations: SQL's JOIN operations allow for combining related data from multiple tables, making it possible to extract meaningful insights from the database. For example, joining hotel information with booking data to generate a report of booked and available rooms.
+10. Data Migration and Backup:
+Backup and Recovery: MySQL provides tools like mysqldump to create backups of your database, which can be used for disaster recovery or transferring data between systems.
+Data Migration: MySQL supports data migration through data export/import tools, which can be used to move data from one instance to another or between different environments.
+Conclusion:
+In projects like a hotel booking application, MySQL queries are used for efficiently managing and retrieving data, ensuring data consistency, enabling complex reporting and analysis, and providing scalability and security. The relational nature of MySQL helps structure the data in a way that supports relationships between entities like hotels, rooms, and bookings, making it a suitable choice for projects requiring robust data management
+
+
+
+
+
+
+
+
+
+Questions Core Java ABHISHEK
+1. Define JDK, JRE and JVM.
+2. Significance of Public Static void main ( ).
+3. Why main method support string[] args ( )?
+4. Constructor chaining.
+5. OOPs Concept (Inheritance, Polymorphism, Abstraction encapsulation).
+6. Difference b/w Interface and Abstract Class.
+7. Multiple catch Block.
+8. Final, Finally and Finalize.
+9. Is String inheritable? and how can we create our own inheritable class?
+10. HashMap Vs Concurrent HashMap.
+11. HashSet Vs HashMap.
+12. Internal working of HashMap.
+13. How HashSet avoid duplicate values in collection?
+14. Stream API and its uses.
+15. How to restrict a class to create only single instance?
+16. Programs: -
+
+• Sorting of Array
+• Palindrome (string, Integer)
+• Largest element in an array
+• Occurrence of character in a given string.
+• Programs related to collection to add elements and iterate them.
+• Program to count the number of words in string.
+II
+Spring Boot
+1. Significance of spring boot over spring frameework.
+2. Different annotations (Authorized Requested Parma etc).
+3. Difference b/w @Component and @Service.
+4. @Qualifier.
+5. Define MVC architecture of Spring Boot.
+6. Spring Initializer.
+7. Spring Actuator.
+8. Spring Boot Scope of Bean.
+9. Default scope of bean.
+Hibernate
+1. What is the significance of Hibernate over JDBC.
+2. What is Session and Sessionfactory in Hibernate.
+3. What is Dialect in Hibernate.
+4. Mappings in Hibernate.
+5. What is lazy Eager Loading in Hibernate.
+6. How do we declare multiple primary key in Hibernate.
+7. What is a POJO Class.
+8. What Parameter that Repository accepts.
+III
+SQL
+1. Foreign Key Vs Primary Key.
+2. Delete Vs truncate Command.
+3. What is alias in SQL?
+4. Joint and Types of Joins.
+5. Self-join in SQL.
+6. DDL Vs DML.
+7. Finding 2nd Map Salary from a table.
+8. How to find records of last 10 students.
+9. Finding Duplicate Records from table
+Extra Questions
+1. What is String intern( ) method used for?
+2. What is Runtime Polymorphism?
+3. What is the need of creating incomplete methods in Interface?
+4. Difference b/w this and super keyboard.
+5. How to create Email API to the Project.
+6. JSP tags.
+1. Oops concept? Explain briefly with example.
+2. JDK, JRE and JVM. Is java call by value or call by reference?
+3. What is Class Loader?
+4. What are access specifiers in java?
+5. Difference between abstract class and interface?
+6. What are the new features are there in Java 8?
+7. Difference between Java 7 and Java 8?
+8. Why string is immutable?
+9. Difference between string, string buffer and string builder. When to use string, string buffer and string builder.
+10. What is boxing and unboxing?
+11. What is constant pool?
+12. What are the types of memory in java?
+13. What is static keyword and difference between static and non-static?
+14. Difference between return and return value?
+15. How many types of variables are their java?
+16. What is var type in java?
+17. Difference between final, finally and finalize.
+18. What is constructor? How to call parent class constructor in child class?
+19. What is Constructor overloading and Constructor chaining?
+20. What is default constructor?
+21. What is Functional Interface in java? Can you inherit functional interface?
+22. What is Lambdas Expression?
+23. What is optional class in Java 8?
+24. Why main method is Static?
+25. What is Sam (Single Abstract Method) Interface?
+26. What is marker interface? What all marker interface are there in Java?
+27. What is exception and how to handle exception in java? Exception hierarchy.
+28. Different between exception and error?
+29. Can we write try finally without catch?
+30. Why to use finally block in try catch? Example.
+31. Difference between throw, throws and throwable.
+32. How to create custom exception? Write code.
+33. Suppose there is three class and each class is independent with each other if exception occur in last class then how to handle it in first clas?
+34. Can you write multi catch block?
+35. What is serialization? Why we use serialization?
+36. What is transient keyword?
+37. What is thread?
+38. Explain thread life cycle. What is thread pool?
+39. What is multithreading?
+40. Difference between thread and process?
+41. What is thread join?
+42. Difference between wait and sleep.
+43. Difference between wait, notify and notify all.
+44. What is thread synchronization?
+45. What is type casting and class casting?
+46. Difference between. equals () method and ==.
+47. What is aggregation, association and composition?
+48. Garbage collection in java.
+49. Output: System.out.println(i == j);
+
+Collection Framework
+1. What is collection?
+2. Difference between List and Map.
+3. Difference between Array list and Linked list.
+4. Difference between List and Set.
+5. Difference between Array and Array List.
+6. Difference between Vector and Array List.
+7. Difference between Vector and Queue.
+8. Difference between Hash Set and Linked Hash Set.
+9. Difference between Hash Set and Hash Map.
+10. Difference between Hash Map and Hash Table.
+11. Difference between Hash Map and Linked Hash Map.
+12. Difference between Tree Set and Tree Map.
+13. Difference between Comparator and Comparable.
+14. Difference between Iterator and Iterable.
+15. Difference between Collection and Collections.
+16. What is Collison?
+17. What is Iterator?
+18. How to iterate list?
+19. How to iterate map?
+20. What is Fail Safe Iterator and Fail Fast Iterator?
+21. How to remove duplicate entries from an Array List using stream?
+22. How to add only unique records in Array List?
+23. What will happen if you don’t override hashCode() method and equals() method?
+24. How hash table works internally?
+25. How to sort a collection? How many ways to sort a collection?
+26. How to add a collection in another collection particular index?
+27. How to compare two collection? Hibernate
+
+
+1. What is Hibernate?
+2. What is ORM?
+3. What is HQL?
+4. Difference between JPA and Hibernate?
+5. Difference between JDBC and Hibernate?
+6. What is JPA?
+7. What is persistent in Hibernate?
+8. What is session in Hibernate?
+9. What is session factory?
+10. What is session?
+11. Difference between get() method and load() method.
+12. What is lazy loading in Hibernate?
+13. How many types of association mapping is there in Hibernate?
+14. What are the key components are in Hibernate?
+15. What is transaction in Hibernate?
+
+
+Advanced Java/ J2 EE
+1. Write down the code for JDBC.
+2. Difference between doGet() and doPost() method.
+3. Explain Servlet life cycle.
+4. What is session in servlet?
+5. What is request dispatcher?
+6. What are the features available in Spring Boot?
+7. What is spring initializer?
+8. Difference between spring and spring boot.
+9. What is spring IOC container?
+10. Explain bean life cycle.
+11. What are those spring starter available in spring boot?
+12. What do you mean by Dependency Injection?
+13. What is bean factory?
+14. Bean scope?
+15. What all annotations you know in spring boot?
+16. What is spring MVC?
+17. What is spring profile?
+18. What is spring security?
+19. What is application.property file in spring boot?
+20. What is spring actuator?
+21. How to connect spring boot with the database?
+22. Difference between @Controller and @RestController.
+23. How to use two database in spring boot?
+24. What is web services? Types of web services?
+25. Difference between Monolithic and Micro services?
+26. How you tested web services? Tool you used.
+27. What is idempotent?
+28. Status codes 201, 501, 500, 203, and 404.
+29. What is PACT and OAUTH?
+30. What is post man?
+31. What all HTTP method you used in your project?
+32. How to expose web service and consume web service.
+33. How to send email and write code? Which dependency you added for this?
+34. What all micro services you know?
+35. How you managed you codes or How to share your codes with seniors?
+36. Which design pattern you follow in your project?
+37. What all configuration you have done in your project?
+38. Explain project flow.
+fractal
+
+3.execption (https://www.geeksforgeeks.org/exception-handling- with-method-overriding-in-java/) 
+4.program
+(wap to print a char with max consequtive occurance String str= "aa bb aaa c ab"
+(in this case aaa is max consequtive occurance, so i should print a) String str=
+"aa bbbb aaa c ab"
+(in this case bbbb is max consequtive occurance, so i should print b))
+5.how to pass own attribute (i.e, name="abc") to controller layer or service layer in spring boot 
+6.output:
+**b.java** public class B extends A{ public static void main(String[] args) { B b = new B(); b.test(null);
+java 8 features Lambda expression
+Throw and throws keyword Final finally finalize Hashmap and hashtable Exception Immutable class @controller and @Rest controller
+
+Capgemini
+Java 8 features Access Specifiers
+Arraylist and linkedlist Abstract class and interface @autowired @requestmapping@ getmapping Oops conceptRuntime polymorphism Checked and unchecked exception FinalFinally serialization Overloading and overridingHow to connect 2 tables in spring application Project explanation
+
+Newgen
+Polymorphism Overriding and overloading AbstractionEncapsulation Lambda expression Functional interface Hashmap Arraylist and LinkedList Transient keyword Synchronization ORM tool Project
+
+Fujitsu
+New features of java 
+array list and linked list
+multiple inheritance possible in java 
+How to change port number
+salary query from a table SQL 
+string constant pool 
+string objects stored in string constant pool or stack ? 
+Status codes in Postman 
+try catch finally 
+encapsulation and abstraction 
+hash map 
+@Rest controller and @controller difference 
+@getmapping and @ request mapping
+Get and Load 
+Session Factory and Session 
+what is multithreading, multiprocessing, multitasking and what is interface in java 8 
+default keyword introduce in interface, 
+difference between string bufferand string builder,
+ what is immutable class how u will implement, 
+what is exception and hierarchy, 
+what is the difference between microservice and rest API,
+which collection u have used in ur project...
+
+\CORE JAVA:
+1. Difference Between Object oriented programming and procedure oriented programming.
+2. Is Java 100% object oriented programming language.
+3. Difference between jdk and jvm.
+4. Why pointers are not used in java.
+5. Explain 4 basic oops concepts.
+6. Functional interface and Lambda’s expression. How these two are related to each other.
+7. Use of marker interface.
+8. What is object class and Which methods are present in the Object class.
+9. Difference between abstract class and interface .If there are
+interfaces present then why we use abstract class.
+10. Difference between final,finally and finalize.
+11. What is Exception handling and Explain Exception handling hierarchy .
+12. Difference between throw and throws keyword. 13.What is serialization and deserialization.
+14.Use of super and this keyword. 15.Explain Thread Life Cycle, wait and sleep. 16.How threads are created.
+17.String Builder and String Buffer. 18.Program on Comparator and Comparable. 19.Collections:
+20.Difference between collection and collections. 21.Difference between Arraylist and Linked List. 22.Difference between Array and Arraylist.
+23. Hashmap and Hashtable.Which one is used for better performance.
+24. Program to retrieve 2nd element of the list from the bucket of Hashtable(Collision).
+25. Difference between Hashmap, Hashtable and HashSet. 26.Program to store and retrieve data from the Hashtable. 27.Internal working of Hashmap.
+28. What is Hashcode and Hashing technique. 29.Write a program for reverse of an array Advanced Java:
+
+1. Difference between JPA and Hibernate.
+2. What is Get and Post method.
+3. What is ORM technique.
+4. Annotations used in Hibernate.
+5. What is HQL.
+6. @Value annotation.
+7. Difference between Spring and SpringBoot.
+8. @Qualifier,@Autowired ,@Component,@SpringBoot.
+9. Which annotation starts the SpringBoot Project. 
+10.What is Bean Life Cycle and what is Spring IOC. 
+11.Difference Between @Controller and @RestController. 
+12.What are Stream API’s.
+13.What are Webservices and Microservices. 
+14.REST and SOAP API’s.
+
+
+MYSQL:
+1. What are DML and DDL commands.
+2. What is Stored Procedure.
+3. Difference Between Truncate and Delete.
+4. Views and Types of Joins .
+5. 2nd and 7th maximum salary.
+
+Project:
+Explain briefly your project. How many tables are present in your project. Which type of collection you use in your project. What was your day to day
+work in your company.
+1. What is collection framework?
+2. Difference between arraylist and linked list?
+3. Difference between hashmapand hashtable?
+4. Map interface?
+5. How sort a list?
+6. What is multithreading?
+7. What thread and how many way we can create it?
+8. What is string? Why it is immutable?
+1. OOPS concept (Inheritance, Polymorphism, Abstraction, Encapsulation) details. Difference
+2. between .equals and ==.
+3. Different ways to use a thread. In two ways the thread can be used
+A- By extending the thread class
+B- By implementing the Run able interface.
+4. Java is Pass by value or Pass or reference.
+Java is always pass by value. During method invocation, a copy of each argument, whether its a value or reference, is created in stack memory which is then passed to the
+method.
+5. Is there any other instance in Pass by reference. Difference between Arraylist & Vector.
+6. ArrayList is non-synchronized where as the vector is synchronized. So arraylist performance is better than vector.
+7. What is immutable class. Give example in Java and how we can create it
+8. Difference between abstract class and interface.
+9. Hash Map Vs Hash Set Vs Hashing.
+10. Java 8 features.
+11. Primitive Data Type Vs Object Data Type.
+12. Final Vs Finally Vs Finalize.
+13.If we don’t override hashcode () method then what will happen. If you don't override hashcode() then the default implementation in Object class will be used by collections. This implementation gives different values for different objects, even if they are equal according to the equals() method.
+14. Replace Vs Replace All vs Replace First.
+
+
+
+Java Code and SQL Queries - List of Your Questions
+1. Stream API Interview Questions (Java):
+You asked for interview questions related to Stream API in Java.
+
+
+
+
+2. Java Code for Counting Good Substrings (Length 3):
+Problem: You asked for a solution to count the number of good substrings of length 3 from a given
+string `s`.
+Code:
+public class GoodSubstrings {
+public static int countGoodSubstrings(String s) {
+return (int) java.util.stream.IntStream.range(0, s.length() - 2)
+.filter(i -> isUnique(s.charAt(i), s.charAt(i + 1), s.charAt(i + 2)))
+.count();
+}
+private static boolean isUnique(char a, char b, char c) {
+return a != b && a != c && b != c;
+}
+public static void main(String[] args) {
+String s = "xyzzaz";
+System.out.println(countGoodSubstrings(s)); // Output: 1
+}
+}
+
+
+
+
+
+3. Optimized Code for Counting Good Substrings (Java 8):
+Problem: You wanted an optimized version of the previous code using Java 8 features.
+Code:
+public class GoodSubstrings {
+public static int countGoodSubstrings(String s) {
+return (int) java.util.stream.IntStream.range(0, s.length() - 2)
+.filter(i -> isUnique(s.charAt(i), s.charAt(i + 1), s.charAt(i + 2)))
+.count();
+}
+private static boolean isUnique(char a, char b, char c) {
+return a != b && a != c && b != c;
+}
+public static void main(String[] args) {
+String s = "xyzzaz";
+System.out.println(countGoodSubstrings(s)); // Output: 1
+}
+}
+
+
+
+
+4. SQL Query for Filtering Data Based on Names and Age:
+Problem: You wanted an SQL query that filters data based on `colB` (names) and `colC` (age),
+with additional conditions.
+Query:
+SELECT *
+FROM Emp
+WHERE colB = 'names'
+AND colC = 20
+AND colA = 'data';
+
+
+
+
+5. Code for Calculating Maximum Sum of Contiguous Subarray (Java):
+Problem: You asked for the solution to find the maximum sum of any contiguous subarray of size
+`k`.
+Code:
+public class MaxSumSubarray {
+public static int findMaxSumSubarray(int[] arr, int k) {
+int maxSum = IntStream.range(0, k).map(i -> arr[i]).sum();
+int windowSum = maxSum;
+for (int i = k; i < arr.length; i++) {
+windowSum += arr[i] - arr[i - k];
+maxSum = Math.max(maxSum, windowSum);
+}
+return maxSum;
+}
+public static void main(String[] args) {
+int[] arr = {2, 1, 5, 1, 3, 2};
+int k = 3;
+System.out.println(findMaxSumSubarray(arr, k)); // Output: 9
+}
+}
+
+
+
+6. Code to Print Square of Each Number Using Stream API (Java 8):
+Problem: You wanted Java 8 code to print the square of each number in a list using Stream API.
+Code:
+public class SquareUsingStreams {
+public static void main(String[] args) {
+List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 5);
+numbers.stream()
+.map(number -> number * number)
+.forEach(System.out::println);
+}
+}
+
+
+7. SQL Query for Filtering Data Based on Names and Age (Updated):
+Problem: You wanted an updated SQL query to filter by `names` and `age`, where age equals 20.
+Query:
+SELECT *
+FROM Emp
+WHERE colB = 'names'
+AND colC = 20
+AND colA = 'data';
+
+
+
+8. Java Code to Call a Web Service Using URL, Host, and Authorization (Java 8):
+Problem: You asked how to call a web service with a URL, host, and authorization (auth token).
+Code:
+public class ApiServiceCall {
+public static void main(String[] args) {
+try {
+String urlString = "https://your-host.com/api/endpoint"; // Replace with your URL
+String authToken = "Bearer your-auth-token"; // Replace with your authorization token
+URL url = new URL(urlString);
+HttpURLConnection connection = (HttpURLConnection) url.openConnection();
+connection.setRequestMethod("GET");
+connection.setRequestProperty("Authorization", authToken);
+int responseCode = connection.getResponseCode();
+System.out.println("Response Code: " + responseCode);
+if (responseCode == HttpURLConnection.HTTP_OK) {
+BufferedReader in = new BufferedReader(new
+InputStreamReader(connection.getInputStream()));
+String inputLine;
+StringBuilder response = new StringBuilder();
+while ((inputLine = in.readLine()) != null) {
+response.append(inputLine);
+}
+in.close();
+System.out.println("Response: " + response.toString());
+} else {
+System.out.println("Request failed with response code: " + responseCode);
+}
+} catch (Exception e) {
+e.printStackTrace();
+}
+}
+}
+
+
+
+9. Using REST Client to Call a Web Service with Authorization:
+Problem: You asked how to call a service using a REST client with authorization headers.
+Code:
+public class RestClient {
+public static void main(String[] args) {
+String url = "https://your-api-host.com/api/endpoint"; // Replace with your API URL
+String authToken = "Bearer your-auth-token"; // Replace with your Authorization Token
+RestTemplate restTemplate = new RestTemplate();
+HttpHeaders headers = new HttpHeaders();
+headers.set("Authorization", authToken);
+HttpEntity<String> entity = new HttpEntity<>(headers);
+ResponseEntity<String> response = restTemplate.exchange(url, HttpMethod.GET, entity,
+String.class);
+System.out.println("Response Code: " + response.getStatusCode());
+System.out.println("Response Body: " + response.getBody());
+}
+}
+
+
+
+10. Using REST Client with POST Request and Authorization:
+Problem: You asked for Spring RestTemplate code to make a POST request with data and
+authorization.
+Code:
+public class RestClient {
+public static void main(String[] args) {
+String url = "https://your-api-host.com/api/endpoint"; // Replace with your API URL
+String authToken = "Bearer your-auth-token"; // Replace with your Authorization Token
+String jsonBody = "{"key":"value"}"; // Your JSON or form data
+RestTemplate restTemplate = new RestTemplate();
+HttpHeaders headers = new HttpHeaders();
+headers.set("Authorization", authToken);
+headers.setContentType(MediaType.APPLICATION_JSON);
+HttpEntity<String> entity = new HttpEntity<>(jsonBody, headers);
+ResponseEntity<String> response = restTemplate.exchange(url, HttpMethod.POST, entity,
+String.class);
+System.out.println("Response Code: " + response.getStatusCode());
+System.out.println("Response Body: " + response.getBody());
+}
+} 
+
+
+
+Placed Candidate Questions Vishal Kumar Das 
+
+
+1. Remove the duplicate number with stream Api 
+2. Reverse your name in Java 8 
+3. Oops Concept 
+4. Difference between Linked list and Array list 
+5. Difference between JRE & JDK , JVM 
+6. Spring boot Annotation 
+7. Difference between Micro service and Monolithic 
+8. Design Pattern Explanation 
+9.What is Singleton Class 
+10.Write SQL Query to find out Third Highest Salary 
+11.Explain MVC Architecture 
+12.Explain java 8 features 
+13.Different between Hash Map and Hash code. 
+14.what is Failsafe and fail fast. 
+15. Difference between Collection & Collections. 
+16. How does Hash Map work internally 
+17. Explain the comparable and comparator 
+18. Difference between String Buffer & String Builder 
+19. Explain CI/CD 
+20. Multi thread Life Cycle 
+21 How to create exception in Java 
+22 What is @ Autowierd Annotation 
+23 Difference between @Autowierd & @Beans 
+24 Difference between GET & Load 
+25 Explain Kafka 
+26 Difference between @Path Variable & @Request Param 
+27 Difference between Field Injection , Setter Injection and Constructor Injection 
+28 What is @Qualifier 
+29 Contract between Has code & Equals 
+30 How will you handle multiple threads on the same table at the same time in hibernate 
+31 Difference between Delete and Truncate 
+32 We have two micro services so , how do two micro services communicate with each other
+
+
+
+Krishna Mehta 
+
+Java 8 features
+*Difference*
+Comparable and comparator
+Hash map vs hash table
+Volatile keyword in java
+Construct injection and setter injection difference
+Memory leakage and how u handle
+@auto wired boots in spring boot
+Terminal operation and intermediate operation
+Throw and throws keyword
+ARRAYLIST AND LINKED LIST
+HOW WE HANDLE EXCEPTION IN SPRING BOOT
+Spring boot actuator
+String equals method and double equals method
+Get and load method in Hibernate
+First level caching and second level caching
+Write a program to find duplicates 1,2,3,4,1 using integer list using stream
+Output is 1
+Memory leakage how u handle
+Rest controller and controller difference
+Spring initializer
+How memory management work
+How string is immutable
+Difference between array list and linked list
+Is hash map is thread safe How does circuit breaker work?
+Which design pattern work in micro service
+What type of communication is used in finclinet?
+Is there any other way to resolve bean confliction apart from using @configuration, qualifier 
+
+Suryadeep 
+we have 5 elements in array, 2, 4. Please open your notebook and something text editor. I will use notepad only. Yeah. Yeah. Yeah. So, in array, there is 5 elements, like 2, 4, 6, 8, 10. 4, 6, 8, 10. Yeah. And we have to type a function, like who rotates the array. Like, once the function call, the output will be 4, 6, 8, 10, 2. Yeah. Yeah. And again, the function will be called, then the output will be 6, 8, 10, 2, 4.
+how you decide that you have to use abstract class or interface?
+How do we achieve abstraction?
+What will be the benefit of indexing?
+Can we explain a subset of SQL? You heard about DQL, DLL, and DLL?
+explain our SOLID principle?
+How can you identify the performance problem and how to solve it?
+What is the difference between final, finally, and finalize?
+What is the difference between static methods, static variables, and static classes in Java?
+
+
+1. Spring Boot Dependency Explanation. Why we use dependency in SB? 
+2. Comparable v/s Comparator 
+3. Put v/s Patch 
+4. Java Anagram Grouping problems 
+5. Java, JRE&JDK explain 
+6.Why String is Immutable? 
+7. How many try and catch block we can write in 1 Problem 
+8. Micro service life cycle & Design patter of micro service 
+9. Oops Concepts 
+10. Design patter & Explanation 
+11 Joins in SQL 
+12. Spring boot annotations & Explanations 
+13. Array list v/s Linked list 
+14. Spring v/s Spring Boot 
+15. Sql Queries like minimum, maximum salary of employees 
+16 Remove duplicate elements from Array list 
+17 Singleton Problem 
+18 Multithreading Life Cycle 
+19 We can use Post Mapping instead of Get Mapping 
+20 Restful Api Methods 
+21 Agile Methology 
+22 Scrum meeting & Sprint Meeting 
+23 Problems in Collections & Stream Api 
+24 Java 8 Features 
+25 We can use functional interface in multiple interface in multiple interface 
+26 How to Convert multiple in interface into Functional interface 
+27 New Features in Java 17 as Compare to Java 8 
+28 Predefine methods in functional interface 
+29 @Spring boot application is a combination of how many annotations 
+30 What is use of spring security 
+31 One a binding & Two a building in angular 
+32 Angular lifecycle hooks 
+33 How to convert mutable of control to immutable in Java 
+34 What is 10c Inversion of control & Dependency injection 
+35 Open close principal 
+36 Spring Principal 
+37 Junit & Mockito
+38 Collections v/s Collectors 
+
+Vaishnavi 
+
+1 Spring security & Jwt Token Explain (How to achieve) 
+2 What are the oops concepts (Explain Each) 
+3 Explain Java 8 Features 
+4 Why string in immutable 
+5 Difference between keyword & Abstract keyword 
+6 Use of default keyword & Abstract keyword 
+7 What is exception 
+8 Can we throw exception in main method 
+9 Can constructor be public, protected & Private in same class 
+10 What is parent class of exception 
+11 Difference between Hash Map & Hash Table 
+12 Difference between Hash Map & Concurrent Hash Table 
+13 Difference between Array list & Linked list 
+14 Difference between Collection & Collections 
+15 Difference between Hibernate & Jpa 
+16 Difference between spring & spring boot 
+17 Difference between Rest & Restful 
+18 Difference between HTTP & HTTPS 
+19 Where you here implemented Java 8 Feature & Oops Concept 
+20 What is 400,401,403, 404,500,501,201,200 states 
+21 What is garbage collection 
+22 What is Final, finally, finalize 
+23 What is dispatchers servlet 
+24 What is comparator & comparable 
+25 What @transactional & when to use and why 
+26 @Rest controller why to use this 
+27 Difference between @component & @service 
+28 what is 1st level cache & 2nd level cache 
+29 What are the bean scopes 
+30 Design patterns , solid principle acid properting 
+31 What is Indexing ? why to use 
+32 What one the joins 
+33 @Request body, @response body ,@request param etc 
+34 What is multithreading , what is synchronized 
+35 Null pointer exception when we get
+36 What is bean ?@Bean where to use 
+37 How to create Immutable class 
+38 How to create singleton class 
+39 What is Spring Mvc 
+40 Difference between Drop & Truncate 
+
+
+Swaraj 
+1. Java 8 Features 
+2. Stream Api sorting and mapping ? with employee table 
+3. Difference between Array list and linked list 
+4. What is @component , @transcation , @primary @qualifier 
+5. How does one service communicate with another service 
+6. Difference between @controller & @rest controller 
+7. Difference between Hash map & Hash set 
+8 What are the design patterns 
+9 What is logging 
+10 How do you map you entity class to database Ankit Java & Spring boot 
+
+1. Difference between Float & double 
+2 What is Big Decimal 
+3. What is use of @qualifier annotation 
+4 Explain spring boot is lifecycle 
+5 Explain the thread lifecycle 
+6 What is functional interface and when to use it 
+7 How to create a custom exception in Java 
+8 Spring boot data types for performing mathematical operations 
+9 How to handle restful Api responses in spring boot 
+10 Explain @Spring boot Application 
+11 What is handle restful Api responses in spring boot 
+12 what is spring bean and its scope 
+13 How does spring boot manage dependency injection
+
+Angular 
+1 What is a promise in angular 
+2 What is a pipe in angular 
+3 What is the use of observable in angular 
+4 Explain relative forms in angular 
+5 What is difference between Template driver forms and reactive forms in angular 
+6 How to create a custom validator in angular forms 
+7 What is Ngonit and when is it called in angular 
+
+SAJID 
+1 Can you explain the executor framework in java and its advantages 
+2 Explain the spring boot auto configuration process 
+3 What are spring boor starters and how they helpful 
+4 How does spring security integrate with spring boot 
+5 What is the purpose of the @transactional annotation and how does it work 
+6 How do you configure multiple data sources in a spring boot application 
+7 What is the difference between monolithic and micro services architecture 
+8 What is the role of an Api gateway and which tool have you used 
+9 How do you ensure fault tolerance in micro services 
+10 How would you design A Micro services to be scalable and loosely coupled
+
+Anand Prasad 
+1 Why java is platform Independent 
+2 Principle of Oops 
+3 Immutable in Java 
+4 Difference between Abstract class , Interface 
+5 Difference between Final vs Finally vs Finalized 
+6 Indexing in Database with internal working 
+7 Difference between List & Array list 
+8 If we use JPA In 1st Project , Hibernate in 2nd Project , JPA + Hibernate in 3rd Project which will run faster 
+9 Spring ORM 
+10 Design pattern in Java 11 
+11 Design pattern in Micro services 
+12 How we handle exception in spring boot
+13 How we handle exception in spring boot 
+14 Define Restful web services 
+15 How we implement two database in spring boot 
+
+
+Core Java 
+1 What are the difference between Array list & Linked list 
+2 Explain Oop concepts in Javas 
+3 What is the singleton design pattern & How do you implement it in java 
+4 What are Functional interfaces & how are they used in java 
+5 what is java memory management , explain the role of heap & stack 
+6 What is the default method in an interface 
+7 Difference between checked & unchecked exception 
+8 What is reflection in java , How is it used 
+9 Concept of stream in Java 8 
+10 String , string builder , String Buffer 
+
+My SQL 
+1 Explain Acid Properties 
+2 Indexes in My Sql 
+3 How you optimize slow Sql queries 
+4 What is stored procedure 
+5 JOIN 
+6 Normalization Vs Denormalization Spring Boot 
+
+
+1 Key features of spring boot . How does it differ from the traditional spring framework 
+2 Explain the role of @spring boot Application annotation
+3 What is dependency injection in spring , what are different types of dependency injection in spring 
+4 How do you configure properties in spring boot 
+5 Spring boot Actuator 
+6 Spring Boot handle exception 
+7 What are profiles in spring boot
+8 How to create RESTFUL API in spring boot , explain 
+9 Spring Security 10 Transactions in Spring Boot
+
+Scenario
+1 Your application is querying a large dataset & the response time is slow. How would you optimize the performance of the database 
+2 You are building a RESTAPI using spring boot & you need to handle custom exception like Resource Not Found Exception globally . How would you implement this 
+3 Your API needs to allow users to upload & download large files. What approach would you take to ensure efficient & secure file handling 
+
+1 How do you handle exception in spring boot \
+2 What are the main features of Java 8 
+3 Difference between Hash map & Hash table 
+4 How does the final keyword work in java 
+5 What is the difference between method overloading and method overriding 
+6 What is an abstract class, How is it different from an interface \
+7 How does java handle exception , explain try catch-finally 
+8 What is the difference between Array list and linked list 
+9 What is the difference between Throw & throws 
+10 How would you optimize a java application for better performance 
+11 Explain different spring boot annotation (@qualifier, @transactional, @controller etc) 
+12 Difference between spring and spring boot 
+13 What is the start point and end point of spring boot application 
+14 Explain the internal working of hash map
+
+
+TOPIC3:STREAM API
+1.program to filter given ArrayList?
+2.program to find duplicate element ?
+3.program to find the sum of ArrayList?
+4.program to find non repeated Character from given string?
+5.program to find repeated Character from given string?
+6.program to find the maximum value element present in given straem?
+7.write a program where Class is Empoyee and this Class Has fields like 
+  id(key) and salary(value) and just display the salary into list
+
+                    
