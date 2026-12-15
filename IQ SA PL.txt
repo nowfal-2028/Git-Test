@@ -1113,13 +1113,16 @@ Updated Questions
 12.what difference microservices i use in my project
 13.project architecture
 14.angular advantage
-15.I have a CheckKeyException. I have a class. So, in child class, how I need to handle the CheckKeyException? Let's say, I have an inheritance from pad to child class. Okay. So, in pad class, I have a method. I have a CheckKeyException. Do I need to handle child class as well?
+15.I have a CheckKeyException. I have a class. So, in child class, how I need to handle the CheckKeyException? 
+      Let's say, I have an inheritance from pad to child class. Okay. So, in pad class, I have a method. 
+      I have a CheckKeyException. Do I need to handle child class as well?
 16.Demon thread
 17.default garbage collector.
 18.default method
 19.regards map what is method
 20.java 8 feture
-21.I am having an API, I am calling the API, so the API should do the process, no need to wait to give the response. So, how can I achieve this one?
+21.I am having an API, I am calling the API, so the API should do the process, no need to wait to give the response. 
+    So, how can I achieve this one?
 22.How Microservices Communicate?
 23.How to manage API security & authentication
 24.who provide data for frontend?
@@ -1131,9 +1134,16 @@ Updated Questions
 30.What are Stereotype Annotations?
 31.What is a Bean?
 32.@Component?
-33.When I call a method in a Spring Boot application (e.g., a REST API), how exactly does Spring Boot run that method under the hood?
-34.Suppose I have an employee class and I have this ID name, age, gender, department, year of joining, and salary. I just want to find out that how many male and female employees are working in female and mail in this work?
-35.Whenever we are storing the data in RAM, using PUT method, key-value method, it is storing in the bucket form, right? So, suppose you have an employee object, employee object, employee class is there, and you are storing that into HashMap, with different employee values as, consider it as band level or anything, okay? So, in that case, whenever you are calling, you get that value, okay? So, I mean, is there any, there will be a chance of a hashing for data, right? HashMap. So, how HashMap converts hashing for data?
+33.When I call a method in a Spring Boot application (e.g., a REST API), 
+   how exactly does Spring Boot run that method under the hood?
+34.Suppose I have an employee class and I have this ID name, age, gender, department, year of joining, and salary. 
+       I just want to find out that how many male and female employees are working in female and mail in this work?
+35.Whenever we are storing the data in RAM, using PUT method, key-value method, 
+      it is storing in the bucket form, right? So, suppose you have an employee object, employee object, 
+      employee class is there, and you are storing that into HashMap, with different employee values as, 
+      consider it as band level or anything, okay? So, in that case, whenever you are calling, you get that value, okay? 
+      So, I mean, is there any, there will be a chance of a hashing for data, right? HashMap. 
+      So, how HashMap converts hashing for data?
 36.final finaly finalize
 37.How to handle exception in spring boot.
 38.What is a Partition?
@@ -1196,7 +1206,9 @@ Microservices & Java Interview Questions
 
 
 What is JasperReports?
-Answer: JasperReports is an open-source Java reporting tool that helps create dynamic, pixel-perfect reports. It supports exporting reports to various formats, such as PDF, HTML, Excel, Word, and CSV. It is widely used for generating reports in enterprise applications due to its ease of integration with Java frameworks.
+Answer: JasperReports is an open-source Java reporting tool that helps create dynamic, pixel-perfect reports. 
+It supports exporting reports to various formats, such as PDF, HTML, Excel, Word, and CSV. 
+It is widely used for generating reports in enterprise applications due to its ease of integration with Java frameworks.
 ---
 2. What are the key features of JasperReports?
 Answer:
@@ -1216,7 +1228,8 @@ Margins (top, bottom, left, right).
 </band>
 </pageHeader>
 Can JasperReports be used with NoSQL databases?
-Answer: Yes, JasperReports can connect to NoSQL databases (like MongoDB) by using custom adapters or third-party libraries to fetch data and convert it into a JRDataSource.
+Answer: Yes, JasperReports can connect to NoSQL databases (like MongoDB) by using custom adapters 
+or third-party libraries to fetch data and convert it into a JRDataSource.
 Try-Finally vs Try-With-Resources
 Try-Finally
 Definition: Ensures resources are closed or cleaned up manually using a finally block.
@@ -1245,7 +1258,9 @@ Always handle exceptions gracefully using try-catch blocks and avoid causing err
 Why is the POST HTTP Method Used for Login Functionality?
 The POST method is used for login functionality due to the following reasons:
 1. Security:
-Sensitive Data: When logging in, credentials (username/password) are sent to the server. Using POST ensures data is sent in the request body, not in the URL, reducing the risk of exposure in browser history, logs, or caching systems.
+Sensitive Data: When logging in, credentials (username/password) are sent to the server. 
+Using POST ensures data is sent in the request body, not in the URL, 
+reducing the risk of exposure in browser history, logs, or caching systems.
 Encrypted Transmission: POST works well with HTTPS, ensuring the credentials are encrypted during transit.
 How to Get Username from Request Body
 To get the username from the request body in a Java-based web application (e.g., using Spring Boot), follow these steps:
@@ -1380,17 +1395,25 @@ request would you create?
 
 
 Company Overview:
-DXC’s emphasis on innovation and excellence to solve complex challenges, and contribute to the success of high-impact projects. DXC also focused on modernizing IT infrastructures, optimizing processes, and driving innovation through cutting-edge technologies so that it can deliver secure, scalable, and optimized solutions across public, private, and hybrid cloud environments.
+DXC’s emphasis on innovation and excellence to solve complex challenges, 
+and contribute to the success of high-impact projects. 
+DXC also focused on modernizing IT infrastructures, optimizing processes, 
+and driving innovation through cutting-edge technologies so that it can deliver secure, 
+scalable, and optimized solutions across public, private, and hybrid cloud environments.
 Domains:: Insurance and Health Care and Hotel Management
 —--------------------------------------------------------
 INTRODUCTION::
 My name is Darshan Nagaraju, I'm from Bangalore. I have done my Engineering in Computer science.
 I have been working at DXC Technology, Bangalore, for the past 3.5 years as a Java Developer.
-In my current role, I specialize in backend development, working with Java, Spring Boot, Spring Security, Hibernate, Microservices and RESTful APIs.
+In my current role, I specialize in backend development, working with Java, Spring Boot, 
+Spring Security, Hibernate, Microservices and RESTful APIs.
 My key project which I contributed to was Lodgify, it is a hotel search and booking application.
 This allows users to search for hotels and rooms based on location and other relevant filters.
 This creates a seamless booking experience to users while maintaining scalability and performance.”
-My responsibilities included designing and developing microservices using Spring Boot, and implementing RESTful APIs for features like hotel search, room availability, and booking features, and optimizing database interactions to enhance application performance and I also worked on integrating third-party services like payment gateways to ensure seamless transactions.
+My responsibilities included designing and developing microservices using Spring Boot, 
+and implementing RESTful APIs for features like hotel search, room availability, and booking features, 
+and optimizing database interactions to enhance application performance. 
+I also worked on integrating third-party services like payment gateways to ensure seamless transactions.
 I also have hands-on experience with MySQL, where I designed and optimized relational database schemas, wrote complex queries, and improved application performance.
 Additionally, I have worked with AWS S3 to implement image upload functionalities, ensuring efficient file storage and retrieval for better performance.
 OPTIONAL::
@@ -1400,8 +1423,18 @@ Contributing to CI/CD pipelines using Jenkins and Docker to streamline deploymen
 Project Related questions
 1 . Can you explain the architecture of the Lodgify application?
 Answer:
-The Lodgify application is built on a microservices architecture using Spring Boot. Each microservice is responsible for a specific functionality, such as hotel search, room availability, and bookings. The backend communicates with the frontend via RESTful APIs. We use MySQL for the relational database, ensuring optimized query performance. Third-party services, such as payment gatieways, are integrated to handle transactions. For file storage, such as hotel images, we implemented AWS S3 for efficient and scalable storage. CI/CD pipelines using Jenkins and Docker ensure seamless deployments.
+The Lodgify application is built on a microservices architecture using Spring Boot. 
+Each microservice is responsible for a specific functionality, such as 
+hotel search, 
+room availability, 
+and bookings. 
+The backend communicates with the frontend via RESTful APIs. 
+We use MySQL for the relational database, ensuring optimized query performance. 
+Third-party services, such as payment gatieways, are integrated to handle transactions. 
+For file storage, such as hotel images, we implemented AWS S3 for efficient and scalable storage. 
+CI/CD pipelines using Jenkins and Docker ensure seamless deployments.
 —--------------------------------------------------------
+
 2. How did you ensure the scalability and performance of the application?
 Answer:
 We implemented several strategies for scalability and performance:
@@ -1411,18 +1444,27 @@ We implemented several strategies for scalability and performance:
 4. Load Balancing: Deployed the application with load balancers to distribute traffic evenly across servers.
 5. Cloud Storage: Leveraged AWS S3 for efficient handling of large file uploads and retrievals.
 —--------------------------------------------------------
+
+
 3. Can you describe a challenging feature you worked on in Lodgify?
 Answer:
-One challenging feature was integrating a payment gateway for seamless transactions. It required implementing secure RESTful APIs, ensuring compliance with PCI-DSS standards, and handling edge cases like payment failures or timeouts. We used Spring Security to manage user authentication during transactions and ensured retry mechanisms for failed payments.
+One challenging feature was integrating a payment gateway for seamless transactions. 
+It required implementing secure RESTful APIs, ensuring compliance with PCI-DSS standards, 
+and handling edge cases like payment failures or timeouts. 
+We used Spring Security to manage user authentication during transactions and ensured retry mechanisms for failed payments.
 —--------------------------------------------------------
+
 4. How did you implement file storage for hotel images in the application?
 Answer:
 We used AWS S3 to handle image uploads and storage. I implemented an efficient system to upload, retrieve, and delete images using AWS SDK. Images are stored with unique identifiers to prevent overwriting. To improve performance, we used pre-signed URLs for secure and temporary access to the images.
 —--------------------------------------------------------
+
 5. What techniques did you use for writing unit and integration tests?
 Answer:
 For unit testing, I used JUnit and Mockito to mock dependencies and verify the functionality of isolated methods. Integration tests were written to validate the behavior of multiple components working together. These tests included database interactions, where we used in-memory databases like H2 for simulation.
 —--------------------------------------------------------
+
+
 6. How did you handle database optimization in MySQL?
 Answer:
 I optimized the database by:
@@ -1450,11 +1492,14 @@ I used the AWS SDK for Java to integrate AWS S3. The implementation included cre
 Answer:
 I contributed to setting up CI/CD pipelines using Jenkins. The pipeline included building the project with Maven, running unit tests, and deploying Docker containers to the server. It ensured quick and automated deployments, reducing manual intervention.
 —--------------------------------------------------------
+
 5. How did you manage environment-specific configurations in your application?
 Answer:
 We used Spring Profiles for managing environment-specific configurations, such as database URLs, API keys, and properties. This allowed seamless switching between environments like development, staging, and production without manual changes.
 —--------------------------------------------------------
 —--------------------------------------------------------
+
+
 To search hotels and rooms based on criteria like area and country in the Lodgify application or a similar hotel booking system, the process generally involves the following steps:
 1. Database Schema Design
 Ensure the database schema supports querying hotels and rooms based on area and country. Here's a simplified structure:
@@ -1466,8 +1511,10 @@ Hotel Table: hotel_id, hotel_name, country_id, area_id, address, contact_info
 Room Table: room_id, hotel_id, room_type, price, availability
 Location Table: location_id, country_name, area_name
 ---
+
 2. API Design for Hotel Search
-To search for hotels based on area and country, you can expose a RESTful API. The API should accept filters like country and area, along with optional parameters like check-in/check-out dates, number of guests, etc.
+To search for hotels based on area and country, you can expose a RESTful API. 
+The API should accept filters like country and area, along with optional parameters like check-in/check-out dates, number of guests, etc.
 Example API:
 GET /api/hotels/search?country=India&area=Bangalore
 The API would typically:
@@ -1476,7 +1523,8 @@ Query the backend database to retrieve matching hotels and rooms.
 Return the relevant hotel and room details in the response.
 ---
 3. Backend Logic for Searching Hotels and Rooms
-The backend logic will involve constructing a query that filters hotels based on the country and area. In a Spring Boot application, you can use Spring Data JPA or Hibernate to query the database.
+The backend logic will involve constructing a query that filters hotels based on the country and area. 
+In a Spring Boot application, you can use Spring Data JPA or Hibernate to query the database.
 Example code for querying hotels based on country and area:
 public interface HotelRepository extends JpaRepository<Hotel, Long> {
 List<Hotel> findByCountryAndArea(String country, String area);
